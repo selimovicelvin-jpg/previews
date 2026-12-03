@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Solar Nail Studio | San Antonio — concept preview</title>
+<style>:root{--p:#ff7a59;--acc:#ff7a59;--accink:#1b1424;--bg:#fff9f5;--ink:#24182c;--card:#fff;--alt:#fff0e8;--h2:#3b1f4a;--hf:'Futura','Avenir Next',sans-serif;--hbg:#1b1424;--hink:#fff;--herobg:radial-gradient(circle at 80% 30%,#4a2a5e,#1b1424 60%);--heroink:#fff;--fbg:#1b1424;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+h1,h2,h3{font-family:var(--hf);line-height:1.1}
+.demo{background:#fff7d6;color:#5c4400;font-size:13px;text-align:center;padding:8px 12px}
+header{position:sticky;top:0;z-index:20;background:var(--hbg);color:var(--hink);display:flex;justify-content:space-between;align-items:center;padding:12px 5vw;border-bottom:1px solid #0000000f}
+.logo{font-family:var(--hf);font-weight:800;font-size:19px}
+.btn{display:inline-block;background:var(--acc);color:var(--accink);text-decoration:none;border:0;padding:12px 20px;border-radius:var(--r);font-weight:700;font-size:15px;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
+.hero{background:var(--herobg);color:var(--heroink);padding:56px 5vw}
+.hero h1{font-size:clamp(36px,6.5vw,60px);margin:14px 0}
+.hero p{font-size:18px;opacity:.85;max-width:540px;margin-bottom:24px}
+.pill{display:inline-block;background:#ffffff26;border:1px solid #ffffff40;padding:7px 13px;border-radius:999px;font-weight:700;font-size:14px}
+.light .pill{background:#0000000a;border-color:#00000014}
+section{padding:60px 5vw}
+h2{font-size:clamp(28px,5vw,40px);margin-bottom:10px;color:var(--h2)}
+.lead{opacity:.75;max-width:640px;margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:var(--card);border-radius:16px;padding:22px;border:1px solid #0000000d}
+.card h3{font-size:19px;margin-bottom:6px;color:var(--h2)}
+.alt{background:var(--alt)}
+form{display:grid;gap:10px;max-width:560px}
+input,textarea,select{padding:13px;border:1px solid #0000002a;border-radius:10px;font:inherit;background:#fff;color:#111}
+footer{background:var(--fbg);color:#ffffffcc;padding:28px 5vw;font-size:14px}
+.float{position:fixed;right:14px;bottom:14px;z-index:30;box-shadow:0 6px 18px #0005;opacity:0;transform:translateY(20px);pointer-events:none;transition:.3s}.float.show{opacity:1;transform:none;pointer-events:auto}
+@media(min-width:820px){.float{display:none}}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
+.seg button,.chip{border:1.5px solid #0000002a;background:var(--card);color:var(--ink);padding:9px 14px;border-radius:999px;cursor:pointer;font:inherit;font-weight:600;font-size:14px;transition:.15s}
+.seg button.on,.chip.on{background:var(--p);color:#fff;border-color:var(--p)}
+.tool>*{min-width:0}
+.tool{display:grid;grid-template-columns:1fr;gap:22px;align-items:start}
+@media(min-width:900px){.tool{grid-template-columns:1.2fr 1fr}}
+.panel{background:var(--card);border-radius:18px;padding:22px;border:1px solid #0000000d}
+.panel h3{font-size:16px;text-transform:uppercase;letter-spacing:1px;opacity:.7;margin-top:6px}
+.stage{background:var(--card);border-radius:22px;overflow:hidden;box-shadow:0 18px 44px #0000002a;position:relative}
+.stage svg{display:block;width:100%;height:auto}
+.out{margin-top:14px;padding:14px;border-radius:12px;background:var(--alt);font-size:15px}
+.note{font-size:13px;opacity:.6;margin-top:10px}
+.openbadge{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;padding:7px 13px;border-radius:999px;background:#ffffff26;margin-left:6px}
+.openbadge i{width:9px;height:9px;border-radius:50%;background:#aaa;display:inline-block}
+.openbadge.open i{background:#2ecc71;box-shadow:0 0 0 4px #2ecc7144}
+
+/* ===== life layer ===== */
+html{scroll-behavior:smooth}
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--acc);z-index:50}
+.nav{display:none;gap:26px}
+.nav a{color:inherit;text-decoration:none;font-weight:600;font-size:15px;opacity:.8;position:relative}
+.nav a:after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--acc);transition:width .25s}
+.nav a:hover{opacity:1}.nav a:hover:after{width:100%}
+.btn{transition:transform .18s,box-shadow .18s,filter .18s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0003;filter:brightness(1.05)}
+.card,.prob,.light,.opt,.chip,.col{transition:transform .25s,box-shadow .25s,border-color .2s,background .2s}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px #0002}
+.hero2{display:grid;grid-template-columns:1fr;gap:34px;align-items:center}
+.heroart{position:relative;max-width:560px;width:100%;justify-self:center}
+.heroart svg{width:100%;height:auto;display:block;border-radius:22px;box-shadow:0 24px 60px #0004}
+.chipf{position:absolute;background:#fff;color:#1d1d1f;font-weight:700;font-size:14px;padding:9px 14px;border-radius:12px;box-shadow:0 10px 24px #0003;animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;padding:28px 5vw}
+.stat{text-align:center;padding:18px 10px;border-radius:14px}
+.stat b{display:block;font-size:clamp(30px,5vw,44px);line-height:1;color:var(--acc)}
+.stat span{font-size:14px;opacity:.75}
+.steps{display:grid;grid-template-columns:1fr;gap:16px;counter-reset:s}
+.stp{position:relative;padding:22px 20px 20px 70px;border-radius:14px}
+.stp:before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:20px;width:36px;height:36px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-weight:800}
+.stp h3{margin-bottom:4px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.spin{animation:spin 24s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(min-width:700px){.stats{grid-template-columns:repeat(4,1fr)}.steps{grid-template-columns:repeat(4,1fr)}.stp{padding:70px 20px 22px}.stp:before{top:20px}}
+@media(min-width:960px){
+ .nav{display:flex}
+ .hero2{grid-template-columns:1.05fr 1fr}
+ header,section,.hero,.stats,footer{padding-left:max(5vw,calc((100vw - 1180px)/2));padding-right:max(5vw,calc((100vw - 1180px)/2))}
+ .hero{padding-top:80px;padding-bottom:80px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+.tw{animation:tw 2.4s ease-in-out infinite}@keyframes tw{50%{opacity:.2}}.bottle{transition:transform .2s}</style></head><body>
+<div class="demo">Concept preview prepared for Solar Nail Studio by an independent San Antonio web designer. Not the business's official website.</div>
+<header><div class="logo">SOLAR <span style='color:#ff8c42'>☀</span> NAIL STUDIO</div><nav class="nav"><a href="#try">Polish wall</a><a href="#services">Services</a><a href="#how">How it works</a><a href="#contact">Contact</a></nav><a class="btn" href="tel:+12104081991">Call</a></header>
+<div class="hero hero2 "><div>
+ <span class="pill">★ 5.0 · 40 Google reviews</span><span class="openbadge" id="openb"><i></i> </span>
+ <h1>Nails until 11 PM. Seriously.</h1><p>Manicures, pedicures and acrylics on Huebner Rd, open late Tuesday through Saturday. Come by after work, after class or after dinner.</p>
+ <a class="btn" href="#try">Browse the polish wall</a> <a class="btn ghost" href="tel:+12104081991">Call (210) 408-1991</a>
+</div><div class="heroart"><svg viewBox="0 0 400 320"><defs><radialGradient id="sun"><stop offset="0" stop-color="#ffd36e"/><stop offset="1" stop-color="#ff7a59"/></radialGradient></defs><rect width="400" height="320" fill="#1b1424"/>
+<g class="spin" style="transform-origin:200px 150px"><g stroke="#ffb24766" stroke-width="6" stroke-linecap="round"><path d="M200 40v-20M200 280v20M90 150H70M310 150h20M122 72l-14-14M278 228l14 14M278 72l14-14M122 228l-14 14"/></g></g>
+<circle cx="200" cy="150" r="78" fill="url(#sun)"/><g transform="translate(200 160)"><rect x="-22" y="-18" width="44" height="66" rx="12" fill="#9b111e"/><rect x="-11" y="-48" width="22" height="34" rx="4" fill="#2a2a2a"/><path d="M-12-6v44" stroke="#fff8" stroke-width="4" stroke-linecap="round"/></g>
+<g fill="#fff"><circle class="tw" cx="60" cy="50" r="2"/><circle class="tw" style="animation-delay:-1s" cx="340" cy="60" r="2.4"/><circle class="tw" style="animation-delay:-2s" cx="320" cy="270" r="1.8"/><circle class="tw" cx="80" cy="260" r="2"/></g></svg><div class="chipf" style="left:-10px;bottom:26px">🌙 Open till 11 PM</div><div class="chipf" style="right:-8px;top:22px;animation-delay:-2s">💅 Mani · Pedi · Acrylics</div></div></div>
+<div class="stats" style="background:var(--card)"><div class="stat"><b data-count="5.0" data-dec="1">5.0</b><span>Google rating</span></div><div class="stat"><b data-count="40">40</b><span>Google reviews</span></div><div class="stat"><b data-count="11">11</b><span>PM closing, Tue–Sat</span></div><div class="stat"><b data-count="7">7</b><span>days a week</span></div></div>
+<section id="try" class="alt"><h2>Tap a bottle, see the mani</h2><p class="lead">Browse the polish wall and see each color on a full set. Save up to 3 favorites, or let the dice pick one for you.</p><div class="tool"><div class="stage" style="background:#1b1424;padding:18px"><div id="wall" style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px"></div></div>
+<div class="panel"><h3>Preview</h3><svg viewBox="0 0 300 200" style="width:100%"><rect width="300" height="200" rx="16" fill="#f7efe9"/><g id="mani"></g></svg>
+<h3 style="margin-top:12px">Your shortlist (up to 3)</h3><div id="picks" class="seg"></div>
+<p class="note">Can't decide? Bring this shortlist. Reviewers say the techs here are patient with indecisive clients.</p>
+<button class="btn" id="surprise" style="margin-top:6px">🎲 Surprise me</button> <a class="btn ghost" href="#contact" onclick="toForm('Thinking about: '+PK.map(p=>p[0]).join(', '))">Send my shortlist</a></div></div></section>
+<section id="services"><h2>Services</h2><p class="lead">Full-service nails, done without rushing.</p><div class="grid"><div class="card"><h3>Manicures</h3>Shaped carefully and finished in the color you choose.</div><div class="card"><h3>Pedicures</h3>Relaxing pedicures, for one person or a group of friends.</div><div class="card"><h3>Acrylic sets</h3>Full sets and fills, in any shape you like.</div><div class="card"><h3>Late-night appointments</h3>Open until 11 PM, Tuesday through Saturday.</div></div></section>
+<section id="how" class="alt"><h2>How it works</h2><p class="lead">From the first message to the finished job.</p><div class="steps"><div class="stp" style="background:var(--card)"><h3>Choose a color</h3>Use the polish wall or bring a photo.</div><div class="stp" style="background:var(--card)"><h3>Come in</h3>Day or evening, including late nights.</div><div class="stp" style="background:var(--card)"><h3>Take your time</h3>The techs take as long as the set needs.</div><div class="stp" style="background:var(--card)"><h3>Leave happy</h3>Clients rate it 5.0 on Google.</div></div></section>
+<section id="contact"><h2>Request an appointment</h2><p class="lead">Tell us when you'd like to come in.</p>
+<form id="qf"><input placeholder="Your name" required><input type="tel" placeholder="Phone" required><textarea id="qmsg" rows="4" placeholder="Day, time and service"></textarea><button class="btn">Send request</button></form><br>
+<div class="grid"><div class="card"><h3>Hours</h3>Mon 9:30 AM – 7 PM<br>Tue–Sat 9:30 AM – 11 PM<br>Sun 12 – 6 PM</div><div class="card"><h3>Phone</h3><a href="tel:+12104081991">(210) 408-1991</a></div><div class="card"><h3>Area</h3>14602 Huebner Rd, Suite 108</div></div></section>
+<footer>© Solar Nail Studio · San Antonio, TX</footer>
+<a class="btn float" href="tel:+12104081991">📞 Call</a>
+<script>
+const HOURS=[[720, 1080], [570, 1140], [570, 1380], [570, 1380], [570, 1380], [570, 1380], [570, 1380]];
+(function(){const b=document.getElementById('openb');if(!b)return;const n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));const h=HOURS[n.getDay()];const m=n.getHours()*60+n.getMinutes();const o=h&&m>=h[0]&&m<h[1];b.classList.toggle('open',!!o);b.lastChild.textContent=o?' Open now':' Closed now';})();
+document.getElementById('qf').onsubmit=e=>{e.preventDefault();e.target.innerHTML='<p><b>Demo only:</b> on the live site, this request would go straight to the Solar team by text and email.</p>'};
+function toForm(t){const q=document.getElementById('qmsg');q.value=t}
+
+const POL=[['Rose quartz','#f2b8c6'],['Ruby','#9b111e'],['Champagne','#e9d3b0'],['Lavender haze','#c3b1e1'],['Ocean','#2f6f9f'],['Mint','#a8e6cf'],['Sunset','#ff8c42'],['Black velvet','#151515'],['Mauve','#a76a86'],['Gold leaf','#d4af37'],['Berry','#6d1a4a'],['Milky white','#f6f1ea'],['Olive','#6b7a3a'],['Hot pink','#ff3c8e'],['Cocoa','#5a3a2a'],['Ice blue','#cfe8f7']];
+let PK=[];const wall=document.getElementById('wall');
+wall.innerHTML=POL.map(([n,c],i)=>`<button class="bottle" data-i="${i}" title="${n}" style="background:none;border:0;cursor:pointer;color:#fff;font:inherit;font-size:11px"><svg viewBox="0 0 40 70" style="width:100%;max-width:70px"><rect x="13" y="2" width="14" height="22" rx="3" fill="#2a2a2a"/><rect x="5" y="22" width="30" height="44" rx="9" fill="${c}"/><path d="M11 30v26" stroke="#fff7" stroke-width="3" stroke-linecap="round"/></svg><div style="opacity:.8">${n}</div></button>`).join('');
+function mani(c){let s='';[[60,90,-10],[105,62,-3],[150,55,2],[195,64,8],[240,100,16]].forEach(([x,y,r])=>{s+=`<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-17" y="0" width="34" height="140" rx="17" fill="#e5b496"/><path d="M-12 30V12Q-11 0 0-6Q11 0 12 12V30Z" fill="${c}"/><path d="M-6 26V10" stroke="#fff8" stroke-width="2.5" stroke-linecap="round"/></g>`});document.getElementById('mani').innerHTML=s}
+function pick(i){const p=POL[i];mani(p[1]);if(!PK.find(x=>x[0]===p[0])){PK.push(p);if(PK.length>3)PK.shift()}
+ document.getElementById('picks').innerHTML=PK.map(p=>`<span class="chip on" style="background:${p[1]};border-color:${p[1]};color:${['#f6f1ea','#cfe8f7','#e9d3b0','#a8e6cf','#f2b8c6'].includes(p[1])?'#222':'#fff'}">${p[0]}</span>`).join('');
+ document.querySelectorAll('.bottle').forEach(b=>b.style.transform=b.dataset.i==i?'translateY(-6px) scale(1.06)':'')}
+wall.querySelectorAll('.bottle').forEach(b=>b.onclick=()=>pick(+b.dataset.i));
+document.getElementById('surprise').onclick=()=>pick(Math.floor(Math.random()*POL.length));
+mani('#f2b8c6');
+
+</script>
+<script>
+(()=>{const bar=document.createElement('div');bar.className='progress';document.body.appendChild(bar);
+addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+addEventListener('scroll',()=>{const f=document.querySelector('.float');if(f)f.classList.toggle('show',scrollY>innerHeight*.7)},{passive:true});
+const sel='section h2,section .lead,.card,.prob,.ba,.dash,.chips,.col,.yardmap,.zones,.studio,.stat,.stp,form';
+const els=[...document.querySelectorAll(sel)];els.forEach(e=>e.classList.add('reveal'));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const sib=[...e.target.parentElement.children].indexOf(e.target);e.target.style.transitionDelay=Math.min(sib,6)*70+'ms';e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+els.forEach(e=>io.observe(e));
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=parseFloat(el.dataset.count),dec=+el.dataset.dec||0,suf=el.dataset.suf||'';let t0=null;
+ const step=t=>{t0=t0||t;const p=Math.min((t-t0)/1400,1),v=end*(1-Math.pow(1-p,3));el.textContent=v.toFixed(dec)+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step);co.unobserve(el)}),{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(e=>co.observe(e));
+const art=document.querySelector('.heroart');if(art&&matchMedia('(pointer:fine)').matches){art.parentElement.addEventListener('mousemove',e=>{const r=art.getBoundingClientRect(),x=(e.clientX-r.left-r.width/2)/r.width,y=(e.clientY-r.top-r.height/2)/r.height;art.style.transform=`perspective(900px) rotateY(${x*6}deg) rotateX(${-y*6}deg)`});art.parentElement.addEventListener('mouseleave',()=>art.style.transform='')}
+})();
+</script>
+</body></html>
