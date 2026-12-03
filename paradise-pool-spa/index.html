@@ -1,105 +1,48 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>Paradise Services Pool &amp; Spa | San Antonio, TX</title><style>
-:root{--green:#145c7a;--green-dark:#0d4057;--tan:#eff6f8;--line:#ddd8cc;--text:#1f2420;--muted:#4d554f}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;font-size:19px;line-height:1.6;color:var(--text);background:#fff}
-a{color:var(--green)}
-.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
-.demo{background:#fff7d6;color:#5c4400;font-size:14px;text-align:center;padding:8px 12px}
-.topbar{background:var(--green-dark);color:#fff;font-size:17px}
-.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
-.topbar a{color:#fff;font-weight:700;text-decoration:none}
-header{border-bottom:1px solid var(--line);background:#fff}
-header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px;gap:16px}
-.brand{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:700;color:var(--green-dark);line-height:1.2}
-.brand small{display:block;font-family:inherit;font-size:15px;font-weight:400;color:var(--muted)}
-nav a{margin-left:22px;text-decoration:none;color:var(--text);font-size:17px}
-nav a:hover{text-decoration:underline}
-.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:700;font-size:19px;padding:15px 26px;border-radius:6px;border:2px solid var(--green);cursor:pointer;font-family:inherit}
-.btn:hover{background:var(--green-dark)}
-.btn.outline{background:#fff;color:var(--green)}
-.hero{background:var(--tan);border-bottom:1px solid var(--line)}
-.hero .wrap{display:grid;grid-template-columns:1fr;gap:32px;padding-top:48px;padding-bottom:48px;align-items:center}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--green-dark);line-height:1.2}
-h1{font-size:clamp(34px,5vw,48px)}
-h2{font-size:clamp(28px,4vw,36px);margin-bottom:12px}
-h3{font-size:23px;margin-bottom:6px}
-.hero p{font-size:21px;color:var(--muted);margin:16px 0 26px;max-width:560px}
-.stars{color:#b7791f;font-size:22px;letter-spacing:2px}
-.rating{font-size:18px;color:var(--muted);margin-bottom:14px}
-.actions{display:flex;flex-wrap:wrap;gap:12px}
-.photo{background:#e7e3d8;border:1px solid var(--line);border-radius:8px;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;text-align:center;color:#6b6457;font-size:16px;padding:20px;overflow:hidden}
-.photo img{width:100%;height:100%;object-fit:cover;display:block}
-section{padding:56px 0;border-bottom:1px solid var(--line)}
-.lead{color:var(--muted);max-width:680px;margin-bottom:28px}
-.services{display:grid;grid-template-columns:1fr;gap:22px}
-.service{border-top:4px solid var(--green);padding-top:14px}
-.service p{color:var(--muted)}
-.ba{position:relative;max-width:900px;aspect-ratio:4/3;border-radius:8px;overflow:hidden;border:1px solid var(--line);background:#e7e3d8;user-select:none;touch-action:none}
-.ba .layer{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-size:17px;color:#6b6457;padding:30px}
-.ba .layer img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ba .before{background:#d9d2c2;clip-path:inset(0 50% 0 0)}
-.ba .label{position:absolute;top:12px;background:#fff;color:var(--text);font-size:15px;font-weight:700;padding:4px 10px;border-radius:4px;z-index:2}
-.ba .bar{position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:#fff;z-index:2;pointer-events:none;box-shadow:0 0 0 1px #0002}
-.ba .knob{position:absolute;top:50%;left:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:#fff;border:2px solid var(--green);z-index:3;pointer-events:none;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--green);font-size:15px}
-.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:4}
-.hint{font-size:16px;color:var(--muted);margin-top:10px}
-.gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.reviews{display:grid;grid-template-columns:1fr;gap:20px}
-blockquote{background:var(--tan);border-left:4px solid var(--green);padding:18px 20px;font-size:19px}
-blockquote footer{font-size:15px;color:var(--muted);margin-top:8px}
-ol.steps{padding-left:26px}
-ol.steps li{margin-bottom:12px;padding-left:6px}
-ol.steps b{color:var(--green-dark)}
-form{display:grid;gap:14px;max-width:620px}
-label{font-weight:700;font-size:18px}
-input[type=text],input[type=tel],textarea{width:100%;padding:14px;font-size:19px;border:2px solid #b9b3a5;border-radius:6px;font-family:inherit;margin-top:4px}
-fieldset{border:2px solid #b9b3a5;border-radius:6px;padding:12px 16px}
-legend{font-weight:700;font-size:18px;padding:0 6px}
-.check{display:flex;align-items:center;gap:10px;padding:6px 0;font-size:18px}
-.check input{width:24px;height:24px}
-.info{display:grid;grid-template-columns:1fr;gap:18px;margin-top:30px}
-.info div{background:var(--tan);padding:18px;border-radius:6px}
-.site-footer{background:var(--green-dark);color:#e8ede9;padding:28px 0;font-size:16px}
-.callbar{position:fixed;left:0;right:0;bottom:0;background:var(--green);padding:10px;text-align:center;z-index:20;box-shadow:0 -2px 8px #0003}
-.callbar a{color:#fff;font-weight:700;font-size:20px;text-decoration:none;display:block}
-@media(min-width:800px){.hero .wrap{grid-template-columns:1.1fr 1fr}.services{grid-template-columns:1fr 1fr}.reviews{grid-template-columns:1fr 1fr 1fr}.info{grid-template-columns:1fr 1fr 1fr}.gallery{grid-template-columns:1fr 1fr 1fr}.callbar{display:none}}
-@media(max-width:799px){nav{display:none}body{padding-bottom:60px}}
-</style></head><body>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Paradise Services Pool &amp; Spa | San Antonio, TX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+<style>:root{--hf:'Nunito';--bf:'Nunito';--p:#127a96;--dark:#0b4f62;--light:#e8f5f8;--acc:#e86a4f;--r:24px}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--bf),system-ui,sans-serif;font-size:19px;line-height:1.65;color:#1f2224;background:#fff}
+h1,h2,h3{font-family:var(--hf),Georgia,serif;line-height:1.15;color:var(--dark)}
+h1{font-size:clamp(34px,5.2vw,52px)}h2{font-size:clamp(28px,4vw,38px);margin-bottom:14px}h3{font-size:22px;margin-bottom:6px}
+a{color:var(--p)}.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.demo{background:#fff7d6;color:#5c4400;font-size:14px;text-align:center;padding:8px 12px;font-family:system-ui,sans-serif}
+.btn{display:inline-block;background:var(--p);color:#fff;text-decoration:none;font-weight:700;font-size:19px;padding:15px 26px;border-radius:var(--r);border:2px solid var(--p);font-family:inherit;cursor:pointer}
+.btn:hover{filter:brightness(.9)}.btn.ghost{background:transparent;color:var(--p)}.btn.light{background:#fff;color:var(--dark);border-color:#fff}
+.lead{color:#4a4f52;max-width:680px;margin-bottom:26px}
+section{padding:60px 0}
+.ph{background:#e9e6df;border-radius:var(--r);display:flex;align-items:center;justify-content:center;text-align:center;color:#6d675d;font-size:16px;padding:20px;aspect-ratio:4/3;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+figure{margin:0}figcaption{font-size:16px;color:#555;margin-top:6px;font-weight:700}
+form{display:grid;gap:14px}label{font-weight:700;font-size:18px}
+input[type=text],input[type=tel],textarea{width:100%;padding:14px;font-size:19px;border:2px solid #b8b4aa;border-radius:var(--r);font-family:inherit;margin-top:4px;background:#fff}
+fieldset{border:2px solid #b8b4aa;border-radius:var(--r);padding:12px 16px}legend{font-weight:700;padding:0 6px}
+.check{display:flex;align-items:center;gap:10px;padding:5px 0;font-weight:400}.check input{width:24px;height:24px;accent-color:var(--p)}
+.callbar{position:fixed;left:0;right:0;bottom:0;background:var(--p);padding:11px;text-align:center;z-index:20}.callbar a{color:#fff;font-weight:700;font-size:20px;text-decoration:none}
+@media(min-width:820px){.callbar{display:none}}@media(max-width:819px){body{padding-bottom:62px}.hide-m{display:none!important}}
+body{background:var(--light)}.col{max-width:760px;margin:0 auto;padding:0 18px}
+.hd{text-align:center;padding:34px 0 10px}.hd .logo{font-family:var(--hf);font-size:clamp(32px,5vw,44px);color:var(--dark);line-height:1.1}.hd small{display:block;color:#666;margin:6px 0 16px}
+.card{background:#fff;border-radius:var(--r);padding:30px;margin:18px 0;box-shadow:0 2px 10px #0000000d}
+.hero{text-align:center}.hero p{font-size:21px;color:#444;margin:14px 0 22px}.stars{color:#c48a12;letter-spacing:2px;font-size:22px}
+.hero .ph{margin-top:24px}
+.sv{display:grid;grid-template-columns:1fr;gap:14px}.sv div{background:var(--light);border-radius:var(--r);padding:18px 20px}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.rv blockquote{padding:14px 0;border-bottom:1px solid #eee;font-size:20px}.rv blockquote:last-child{border:0}.rv cite{display:block;font-style:normal;font-size:15px;color:#777}
+ol.st{padding-left:26px}ol.st li{margin-bottom:10px}
+.facts{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}.facts div{background:var(--light);border-radius:var(--r);padding:14px 18px}
+footer{text-align:center;padding:30px;font-size:15px;color:#666}
+@media(min-width:700px){.sv{grid-template-columns:1fr 1fr}.facts{grid-template-columns:1fr 1fr 1fr}}.hd{background:var(--p);color:#fff;border-radius:0 0 var(--r) var(--r);margin-bottom:8px}.hd .logo,.hd small{color:#fff}.hd .btn{background:#fff;color:var(--dark);border-color:#fff}.hero{text-align:left}</style></head><body>
 <div class="demo">Sample website prepared for Paradise Services Pool &amp; Spa by an independent San Antonio web designer. Not the company's official site.</div>
-<div class="topbar"><div class="wrap"><span>Owner-operated · Mon–Fri 8 AM – 6 PM, Sat 9 AM – 2 PM</span><a href="tel:+12109206003">Call (210) 920-6003</a></div></div>
-<header><div class="wrap"><div class="brand">Paradise Services<small>Pool &amp; Spa</small></div>
-<nav><a href="#services">Services</a><a href="#work">Our work</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav></div></header>
-<div class="hero"><div class="wrap"><div>
- <div class="stars" aria-hidden="true">★★★★★</div><div class="rating">Rated 5.0 out of 5 from 25 Google reviews</div>
- <h1>Pool cleaning, repairs and remodels you can count on</h1><p>Owner Ernesto Puccio has more than 25 years in the pool business. Clients describe him as honest, on time and fairly priced.</p>
- <div class="actions"><a class="btn" href="tel:+12109206003">Call (210) 920-6003</a><a class="btn outline" href="#contact">Ask about your pool</a></div>
-</div><div class="photo" data-photo="hero">Photo of a clean, finished pool</div></div></div>
-<section id="services"><div class="wrap"><h2>What we do</h2><p class="lead">Everything a pool needs, from weekly service to a full remodel.</p><div class="services"><div class="service"><h3>Weekly maintenance</h3><p>Clean water and balanced chemistry, every week.</p></div><div class="service"><h3>Repairs</h3><p>Pumps, heaters, lights and electronics.</p></div><div class="service"><h3>Leak repair</h3><p>Leaks found with a detection team, then fixed and patched.</p></div><div class="service"><h3>Renovations</h3><p>Updates and full remodels for older pools.</p></div></div></div></section>
-<section id="work"><div class="wrap"><h2>Before and after</h2><p class="lead">Drag the white bar left and right to compare the same job before and after.</p>
- <div class="ba" id="ba"><div class="layer after" data-photo="after">&quot;After&quot; photo of the same pool</div><div class="layer before" id="before" data-photo="before">&quot;Before&quot; photo of a pool</div>
-  <span class="label" style="left:12px">Before</span><span class="label" style="right:12px">After</span><div class="bar" id="bar"></div><div class="knob" id="knob">Drag</div>
-  <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Compare before and after"></div>
- <p class="hint">On a phone, slide your finger across the picture.</p><h3 style="margin-top:36px">More recent work</h3><br>
- <div class="gallery"><div class="photo" data-photo="g1">Pool photo</div><div class="photo" data-photo="g2">Pool photo</div><div class="photo" data-photo="g3">Pool photo</div></div></div></section>
-<section id="reviews"><div class="wrap"><h2>What customers say</h2><p class="lead">From Paradise Services Pool &amp; Spa's Google reviews.</p><div class="reviews"><blockquote>"Honest, punctual, efficient, knowledgeable. Great result."<footer>Google review</footer></blockquote><blockquote>"Ernesto answered my call and was on-site the same day."<footer>Google review</footer></blockquote><blockquote>"Ernesto has been taking care of my pool for years, and the level of service he provides is truly exceptional."<footer>Google review</footer></blockquote></div></div></section>
-<section><div class="wrap"><h2>How it works</h2><ol class="steps"><li><b>Call or send the form below.</b> Describe what&#x27;s going on with your pool.</li><li><b>Ernesto takes a look.</b> Often the same day you call.</li><li><b>It gets fixed.</b> Then weekly service keeps it that way if you want it.</li></ol></div></section>
-<section id="contact"><div class="wrap"><h2>Ask about your pool</h2>
- <p class="lead">Fill this out and Ernesto will get back to you. Prefer to talk? Call <a href="tel:+12109206003">(210) 920-6003</a>.</p>
- <form id="qf"><label>Your name<input type="text" required></label><label>Phone number<input type="tel" required></label>
-  <fieldset><legend>What do you need?</legend><label class="check"><input type="checkbox"> Weekly cleaning</label><label class="check"><input type="checkbox"> Green or cloudy water</label><label class="check"><input type="checkbox"> Pump or equipment repair</label><label class="check"><input type="checkbox"> Heater or light repair</label><label class="check"><input type="checkbox"> Leak</label><label class="check"><input type="checkbox"> Remodel</label></fieldset>
-  <label>Anything else we should know? (optional)<textarea rows="4"></textarea></label><button class="btn" type="submit">Send my request</button></form>
- <div class="info"><div><h3>Phone</h3><a href="tel:+12109206003">(210) 920-6003</a></div><div><h3>Hours</h3>Mon–Fri 8 AM – 6 PM<br>Sat 9 AM – 2 PM<br>Sun closed</div><div><h3>Service area</h3>San Antonio and surrounding areas</div></div>
-</div></section>
-<footer class="site-footer"><div class="wrap">© Paradise Services Pool &amp; Spa · San Antonio, Texas</div></footer>
-<div class="callbar"><a href="tel:+12109206003">Call (210) 920-6003</a></div>
-<script>
-// Real photos go here (file names in the same folder). Empty = labeled placeholder.
-var PHOTOS={hero:"",before:"",after:"",g1:"",g2:"",g3:""};
-document.querySelectorAll('[data-photo]').forEach(function(el){var src=PHOTOS[el.getAttribute('data-photo')];if(src){el.textContent='';var i=new Image();i.src=src;i.alt='Paradise Services Pool &amp; Spa photo';el.appendChild(i)}});
-var r=document.getElementById('baRange');if(r){var b=document.getElementById('before'),bar=document.getElementById('bar'),k=document.getElementById('knob');
-function upd(){b.style.clipPath='inset(0 '+(100-r.value)+'% 0 0)';bar.style.left=k.style.left=r.value+'%'}r.addEventListener('input',upd);upd()}
-document.getElementById('qf').onsubmit=function(e){e.preventDefault();this.innerHTML='<p><b>This is a sample.</b> On the real site, your request would be sent straight to Ernesto.</p>'};
-</script></body></html>
+<div class="col"><div class="hd"><div class="logo">Paradise Services</div><small>Pool &amp; Spa</small><a class="btn" href="tel:+12109206003">Call (210) 920-6003</a></div>
+<div class="card hero"><span class="stars">★★★★★</span><div>Rated 5.0 out of 5 by 25 customers on Google</div><h1 style="margin-top:12px">Pool cleaning, repairs and remodels you can count on</h1><p>Owner Ernesto Puccio has more than 25 years in the pool business. Clients describe him as honest, on time and fairly priced.</p><a class="btn ghost" href="#contact">Ask about your pool</a><div class="ph">Photo of a clean, finished pool</div></div>
+<div class="card"><h2>What we offer</h2><p class="lead">Everything a pool needs, from weekly service to a full remodel.</p><div class="sv"><div><h3>Weekly maintenance</h3>Clean water and balanced chemistry, every week.</div><div><h3>Repairs</h3>Pumps, heaters, lights and electronics.</div><div><h3>Leak repair</h3>Leaks found with a detection team, then fixed and patched.</div><div><h3>Renovations</h3>Updates and full remodels for older pools.</div></div></div>
+<div class="card"><h2>Photos</h2><div class="pair"><figure><div class="ph">&quot;Before&quot; photo of a pool</div><figcaption>Before</figcaption></figure><figure><div class="ph">&quot;After&quot; photo of the same pool</div><figcaption>After</figcaption></figure></div><div class="gal"><div class="ph">Pool photo</div><div class="ph">Pool photo</div><div class="ph">Pool photo</div><div class="ph">Pool photo</div></div></div>
+<div class="card rv"><h2>Kind words</h2><blockquote class="q">&ldquo;Honest, punctual, efficient, knowledgeable. Great result.&rdquo;<cite>Google review</cite></blockquote><blockquote class="q">&ldquo;Ernesto answered my call and was on-site the same day.&rdquo;<cite>Google review</cite></blockquote><blockquote class="q">&ldquo;Ernesto has been taking care of my pool for years, and the level of service he provides is truly exceptional.&rdquo;<cite>Google review</cite></blockquote></div>
+<div class="card"><h2>How it works</h2><ol class="st"><li><b>Call or send the form below.</b> Describe what&#x27;s going on with your pool.</li><li><b>Ernesto takes a look.</b> Often the same day you call.</li><li><b>It gets fixed.</b> Then weekly service keeps it that way if you want it.</li></ol></div>
+<div class="card" id="contact"><h2>Ask about your pool</h2><p class="lead">Or simply call <a href="tel:+12109206003">(210) 920-6003</a>.</p><form id="qf"><label>Your name<input type="text" required></label><label>Phone number<input type="tel" required></label>
+<fieldset><legend>What do you need?</legend><label class="check"><input type="checkbox"> Weekly cleaning</label><label class="check"><input type="checkbox"> Green or cloudy water</label><label class="check"><input type="checkbox"> Pump or equipment repair</label><label class="check"><input type="checkbox"> Heater or light repair</label><label class="check"><input type="checkbox"> Leak</label><label class="check"><input type="checkbox"> Remodel</label></fieldset>
+<label>Anything else? (optional)<textarea rows="3"></textarea></label><button class="btn" type="submit">Send my request</button></form>
+<div class="facts"><div><b>Phone</b><br><a href="tel:+12109206003">(210) 920-6003</a></div><div><b>Hours</b><br>Mon–Fri 8 AM – 6 PM<br>Sat 9 AM – 2 PM<br>Sun closed</div><div><b>Area</b><br>San Antonio and surrounding areas</div></div></div>
+<footer>© Paradise Services Pool &amp; Spa · San Antonio, Texas</footer></div><div class="callbar"><a href="tel:+12109206003">Call (210) 920-6003</a></div>
+<script>document.getElementById('qf').onsubmit=function(e){e.preventDefault();this.innerHTML='<p><b>This is a sample.</b> On the real site, your request would go straight to Ernesto.</p>'};</script></body></html>
