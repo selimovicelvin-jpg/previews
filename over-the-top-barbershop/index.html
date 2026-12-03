@@ -1,152 +1,101 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>Over The Top Barbershop | San Antonio — concept preview</title>
-<style>:root{--p:#d42a2a;--acc:#d42a2a;--accink:#fff;--bg:#f5f3ef;--ink:#161616;--card:#fff;--alt:#ebe7e0;--h2:#161616;--hf:'Impact','Haettenschweiler','Arial Narrow Bold',sans-serif;--hbg:#111;--hink:#fff;--herobg:#111;--heroink:#fff;--fbg:#111;--r:6px}
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Over The Top Barbershop | San Antonio, TX</title><style>
+:root{--green:#8f1f1f;--green-dark:#5f1414;--tan:#f4f2ef;--line:#ddd8cc;--text:#1f2420;--muted:#4d554f}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
-h1,h2,h3{font-family:var(--hf);line-height:1.1}
-.demo{background:#fff7d6;color:#5c4400;font-size:13px;text-align:center;padding:8px 12px}
-header{position:sticky;top:0;z-index:20;background:var(--hbg);color:var(--hink);display:flex;justify-content:space-between;align-items:center;padding:12px 5vw;border-bottom:1px solid #0000000f}
-.logo{font-family:var(--hf);font-weight:800;font-size:19px}
-.btn{display:inline-block;background:var(--acc);color:var(--accink);text-decoration:none;border:0;padding:12px 20px;border-radius:var(--r);font-weight:700;font-size:15px;cursor:pointer;font-family:inherit}
-.btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
-.hero{background:var(--herobg);color:var(--heroink);padding:56px 5vw}
-.hero h1{font-size:clamp(36px,6.5vw,60px);margin:14px 0}
-.hero p{font-size:18px;opacity:.85;max-width:540px;margin-bottom:24px}
-.pill{display:inline-block;background:#ffffff26;border:1px solid #ffffff40;padding:7px 13px;border-radius:999px;font-weight:700;font-size:14px}
-.light .pill{background:#0000000a;border-color:#00000014}
-section{padding:60px 5vw}
-h2{font-size:clamp(28px,5vw,40px);margin-bottom:10px;color:var(--h2)}
-.lead{opacity:.75;max-width:640px;margin-bottom:26px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.card{background:var(--card);border-radius:16px;padding:22px;border:1px solid #0000000d}
-.card h3{font-size:19px;margin-bottom:6px;color:var(--h2)}
-.alt{background:var(--alt)}
-form{display:grid;gap:10px;max-width:560px}
-input,textarea,select{padding:13px;border:1px solid #0000002a;border-radius:10px;font:inherit;background:#fff;color:#111}
-footer{background:var(--fbg);color:#ffffffcc;padding:28px 5vw;font-size:14px}
-.float{position:fixed;right:14px;bottom:14px;z-index:30;box-shadow:0 6px 18px #0005;opacity:0;transform:translateY(20px);pointer-events:none;transition:.3s}.float.show{opacity:1;transform:none;pointer-events:auto}
-@media(min-width:820px){.float{display:none}}
-.seg{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
-.seg button,.chip{border:1.5px solid #0000002a;background:var(--card);color:var(--ink);padding:9px 14px;border-radius:999px;cursor:pointer;font:inherit;font-weight:600;font-size:14px;transition:.15s}
-.seg button.on,.chip.on{background:var(--p);color:#fff;border-color:var(--p)}
-.tool>*{min-width:0}
-.tool{display:grid;grid-template-columns:1fr;gap:22px;align-items:start}
-@media(min-width:900px){.tool{grid-template-columns:1.2fr 1fr}}
-.panel{background:var(--card);border-radius:18px;padding:22px;border:1px solid #0000000d}
-.panel h3{font-size:16px;text-transform:uppercase;letter-spacing:1px;opacity:.7;margin-top:6px}
-.stage{background:var(--card);border-radius:22px;overflow:hidden;box-shadow:0 18px 44px #0000002a;position:relative}
-.stage svg{display:block;width:100%;height:auto}
-.out{margin-top:14px;padding:14px;border-radius:12px;background:var(--alt);font-size:15px}
-.note{font-size:13px;opacity:.6;margin-top:10px}
-.openbadge{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;padding:7px 13px;border-radius:999px;background:#ffffff26;margin-left:6px}
-.openbadge i{width:9px;height:9px;border-radius:50%;background:#aaa;display:inline-block}
-.openbadge.open i{background:#2ecc71;box-shadow:0 0 0 4px #2ecc7144}
-
-/* ===== life layer ===== */
 html{scroll-behavior:smooth}
-.progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--acc);z-index:50}
-.nav{display:none;gap:26px}
-.nav a{color:inherit;text-decoration:none;font-weight:600;font-size:15px;opacity:.8;position:relative}
-.nav a:after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--acc);transition:width .25s}
-.nav a:hover{opacity:1}.nav a:hover:after{width:100%}
-.btn{transition:transform .18s,box-shadow .18s,filter .18s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0003;filter:brightness(1.05)}
-.card,.prob,.light,.opt,.chip,.col{transition:transform .25s,box-shadow .25s,border-color .2s,background .2s}
-.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px #0002}
-.hero2{display:grid;grid-template-columns:1fr;gap:34px;align-items:center}
-.heroart{position:relative;max-width:560px;width:100%;justify-self:center}
-.heroart svg{width:100%;height:auto;display:block;border-radius:22px;box-shadow:0 24px 60px #0004}
-.chipf{position:absolute;background:#fff;color:#1d1d1f;font-weight:700;font-size:14px;padding:9px 14px;border-radius:12px;box-shadow:0 10px 24px #0003;animation:bob 4s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-8px)}}
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;padding:28px 5vw}
-.stat{text-align:center;padding:18px 10px;border-radius:14px}
-.stat b{display:block;font-size:clamp(30px,5vw,44px);line-height:1;color:var(--acc)}
-.stat span{font-size:14px;opacity:.75}
-.steps{display:grid;grid-template-columns:1fr;gap:16px;counter-reset:s}
-.stp{position:relative;padding:22px 20px 20px 70px;border-radius:14px}
-.stp:before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:20px;width:36px;height:36px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-weight:800}
-.stp h3{margin-bottom:4px}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
-.spin{animation:spin 24s linear infinite;transform-box:fill-box;transform-origin:center}
-@keyframes spin{to{transform:rotate(360deg)}}
-@media(min-width:700px){.stats{grid-template-columns:repeat(4,1fr)}.steps{grid-template-columns:repeat(4,1fr)}.stp{padding:70px 20px 22px}.stp:before{top:20px}}
-@media(min-width:960px){
- .nav{display:flex}
- .hero2{grid-template-columns:1.05fr 1fr}
- header,section,.hero,.stats,footer{padding-left:max(5vw,calc((100vw - 1180px)/2));padding-right:max(5vw,calc((100vw - 1180px)/2))}
- .hero{padding-top:80px;padding-bottom:80px}
-}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-.pole{animation:pole 2s linear infinite}@keyframes pole{to{transform:translateY(-40px)}}.bl1{animation:snip1 1.2s ease-in-out infinite;transform-origin:0 0}.bl2{animation:snip2 1.2s ease-in-out infinite;transform-origin:0 0}@keyframes snip1{50%{transform:rotate(10deg)}}@keyframes snip2{50%{transform:rotate(-10deg)}}</style></head><body>
-<div class="demo">Concept preview prepared for Over The Top Barbershop by an independent San Antonio web designer. Not the business's official website.</div>
-<header><div class="logo">OVER THE TOP <span style='color:#d42a2a'>✂</span></div><nav class="nav"><a href="#try">Build your cut</a><a href="#services">Services</a><a href="#how">How it works</a><a href="#contact">Contact</a></nav><a class="btn" href="tel:+12103143210">Call the shop</a></header>
-<div class="hero hero2 "><div>
- <span class="pill">★ 4.9 · 727 Google reviews</span><span class="openbadge" id="openb"><i></i> </span>
- <h1>Sharp fades on Culebra Rd.</h1><p>Precision fades, beard work and first haircuts for kids. Friendly barbers, a clean shop, and open 7 days.</p>
- <a class="btn" href="#try">Build your cut</a> <a class="btn ghost" href="tel:+12103143210">Call (210) 314-3210</a>
-</div><div class="heroart"><svg viewBox="0 0 400 320"><defs><pattern id="stripes" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="40" height="40" fill="#fff"/><rect width="13" height="40" fill="#d42a2a"/><rect x="20" width="13" height="40" fill="#1f4aa8"/></pattern></defs>
-<rect width="400" height="320" fill="#111"/><rect x="0" y="250" width="400" height="70" fill="#1c1c1c"/>
-<g transform="translate(110 40)"><rect x="-8" y="0" width="56" height="18" rx="9" fill="#c9a227"/><rect x="0" y="18" width="40" height="200" rx="20" fill="#fff"/><rect x="2" y="20" width="36" height="196" rx="18" fill="url(#stripes)" class="pole"/><rect x="-8" y="218" width="56" height="18" rx="9" fill="#c9a227"/><path d="M8 26v180" stroke="#fff6" stroke-width="5" stroke-linecap="round"/></g>
-<g transform="translate(270 150)" class="snip"><g class="bl1"><path d="M0 0 L80 -12 L82 -6 Z" fill="#ccc"/><circle cx="-18" cy="-14" r="14" fill="none" stroke="#c9a227" stroke-width="6"/></g><g class="bl2"><path d="M0 0 L80 12 L82 6 Z" fill="#aaa"/><circle cx="-18" cy="14" r="14" fill="none" stroke="#c9a227" stroke-width="6"/></g><circle r="4" fill="#333"/></g></svg><div class="chipf" style="left:-10px;bottom:26px">💈 Fades · Beards · Kids</div><div class="chipf" style="right:-8px;top:22px;animation-delay:-2s">⭐ 4.9 from 727 reviews</div></div></div>
-<div class="stats" style="background:var(--card)"><div class="stat"><b data-count="4.9" data-dec="1">4.9</b><span>Google rating</span></div><div class="stat"><b data-count="727">727</b><span>Google reviews</span></div><div class="stat"><b data-count="7">7</b><span>days a week</span></div><div class="stat"><b >Kids</b><span>first cuts welcome</span></div></div>
-<section id="try" class="alt"><h2>Build your cut</h2><p class="lead">Pick your fade height, top length and extras, choose a barber, and send it straight to the shop.</p><div class="tool"><div class="stage" style="background:#111"><svg viewBox="0 0 360 380" id="head">
-<defs><linearGradient id="fadeg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#e0b48f" id="f0"/><stop offset=".35" stop-color="#2a1d16" stop-opacity=".25" id="f1"/><stop offset=".65" stop-color="#1a110c" id="f2"/><stop offset="1" stop-color="#140d09"/></linearGradient></defs>
-<rect width="360" height="380" fill="#151515"/><rect x="150" y="300" width="70" height="80" fill="#c99a76"/>
-<path d="M95 190 C90 110 150 70 205 75 C265 80 290 130 285 190 C282 250 260 300 205 310 C150 312 105 280 95 190Z" fill="#e0b48f"/>
-<path id="sides" d="M95 190 C92 140 115 105 150 92 L242 96 C247 125 247 150 245 170 C236 162 214 162 204 174 L204 246 C176 250 142 246 116 250 C100 234 96 212 95 190Z" fill="url(#fadeg)"/>
-<path id="top" d="M100 150 C100 90 160 55 215 60 C270 65 300 105 290 150 C250 120 160 110 100 150Z" fill="#140d09"/>
-<path id="line" d="M150 92 L242 96 L246 168" stroke="#050302" stroke-width="5" fill="none" stroke-linejoin="round" opacity="0"/>
-<ellipse cx="225" cy="200" rx="22" ry="30" fill="#d4a582"/><circle cx="255" cy="170" r="5" fill="#2a1d16"/><path d="M285 205 l14 22 -16 4" fill="#e0b48f"/>
-<path id="beard" d="M204 240 C206 290 240 316 270 300 C286 288 290 262 286 222 C282 250 268 262 250 258 C236 256 226 262 220 270 C212 262 208 252 204 240Z" fill="#140d09" opacity="0"/>
-</svg></div>
-<div class="panel"><h3>Fade height</h3><input type="range" id="fade" min="0" max="3" value="1" style="width:100%"><div style="display:flex;justify-content:space-between;font-size:13px;opacity:.7"><span>Low</span><span>Mid</span><span>High</span><span>Skin</span></div>
-<h3 style="margin-top:14px">Top</h3><div class="seg" id="topl"><button data-v="short">Short</button><button class="on" data-v="med">Textured</button><button data-v="long">Long</button></div>
-<h3>Extras</h3><div class="seg" id="ext"><button data-v="line">Line-up</button><button data-v="beard">Beard</button></div>
-<h3>Request a barber</h3><div class="seg" id="brb"><button class="on" data-v="First available">First available</button><button data-v="Byron">Byron</button><button data-v="Alfonso">Alfonso</button><button data-v="Raul">Raul</button><button data-v="Mike">Mike</button></div>
-<div class="out" id="sum"></div><br><a class="btn" href="#contact" onclick="toForm(document.getElementById('sum').innerText)">Book this cut</a>
-<p class="note">Barber names are taken from public Google reviews.</p></div></div></section>
-<section id="services"><h2>Services</h2><p class="lead">Cuts for everyone, from first haircuts to sharp skin fades.</p><div class="grid"><div class="card"><h3>Fades</h3>Low, mid, high and skin fades, done precisely.</div><div class="card"><h3>Beard trims</h3>Shaping and line-ups to finish the look.</div><div class="card"><h3>Kids' cuts</h3>Patient barbers for first haircuts and young kids.</div><div class="card"><h3>Fix-ups</h3>Bad cut somewhere else? They'll help fix it.</div></div></section>
-<section id="how" class="alt"><h2>How it works</h2><p class="lead">From the first message to the finished job.</p><div class="steps"><div class="stp" style="background:var(--card)"><h3>Pick your style</h3>Use the cut builder above.</div><div class="stp" style="background:var(--card)"><h3>Choose a barber</h3>Or take whoever's first available.</div><div class="stp" style="background:var(--card)"><h3>Sit back</h3>Clean shop, good conversation.</div><div class="stp" style="background:var(--card)"><h3>Walk out fresh</h3>Rated 4.9 by more than 700 clients.</div></div></section>
-<section id="contact"><h2>Book a cut</h2><p class="lead">Your cut details are filled in automatically.</p>
-<form id="qf"><input placeholder="Your name" required><input type="tel" placeholder="Phone" required><textarea id="qmsg" rows="4" placeholder="Day, time and the cut you want"></textarea><button class="btn">Send request</button></form><br>
-<div class="grid"><div class="card"><h3>Hours</h3>Mon–Sat 10 AM – 7 PM<br>Sun 11 AM – 4 PM</div><div class="card"><h3>Phone</h3><a href="tel:+12103143210">(210) 314-3210</a></div><div class="card"><h3>Area</h3>10151 Culebra Rd, Suite 105</div></div></section>
-<footer>© Over The Top Barbershop · San Antonio, TX</footer>
-<a class="btn float" href="tel:+12103143210">📞 Call</a>
+body{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;font-size:19px;line-height:1.6;color:var(--text);background:#fff}
+a{color:var(--green)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.demo{background:#fff7d6;color:#5c4400;font-size:14px;text-align:center;padding:8px 12px}
+.topbar{background:var(--green-dark);color:#fff;font-size:17px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.topbar a{color:#fff;font-weight:700;text-decoration:none}
+header{border-bottom:1px solid var(--line);background:#fff}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px;gap:16px}
+.brand{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:700;color:var(--green-dark);line-height:1.2}
+.brand small{display:block;font-family:inherit;font-size:15px;font-weight:400;color:var(--muted)}
+nav a{margin-left:22px;text-decoration:none;color:var(--text);font-size:17px}
+nav a:hover{text-decoration:underline}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:700;font-size:19px;padding:15px 26px;border-radius:6px;border:2px solid var(--green);cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--green-dark)}
+.btn.outline{background:#fff;color:var(--green)}
+.hero{background:var(--tan);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1fr;gap:32px;padding-top:48px;padding-bottom:48px;align-items:center}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--green-dark);line-height:1.2}
+h1{font-size:clamp(34px,5vw,48px)}
+h2{font-size:clamp(28px,4vw,36px);margin-bottom:12px}
+h3{font-size:23px;margin-bottom:6px}
+.hero p{font-size:21px;color:var(--muted);margin:16px 0 26px;max-width:560px}
+.stars{color:#b7791f;font-size:22px;letter-spacing:2px}
+.rating{font-size:18px;color:var(--muted);margin-bottom:14px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.photo{background:#e7e3d8;border:1px solid var(--line);border-radius:8px;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;text-align:center;color:#6b6457;font-size:16px;padding:20px;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+.lead{color:var(--muted);max-width:680px;margin-bottom:28px}
+.services{display:grid;grid-template-columns:1fr;gap:22px}
+.service{border-top:4px solid var(--green);padding-top:14px}
+.service p{color:var(--muted)}
+.ba{position:relative;max-width:900px;aspect-ratio:4/3;border-radius:8px;overflow:hidden;border:1px solid var(--line);background:#e7e3d8;user-select:none;touch-action:none}
+.ba .layer{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-size:17px;color:#6b6457;padding:30px}
+.ba .layer img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .before{background:#d9d2c2;clip-path:inset(0 50% 0 0)}
+.ba .label{position:absolute;top:12px;background:#fff;color:var(--text);font-size:15px;font-weight:700;padding:4px 10px;border-radius:4px;z-index:2}
+.ba .bar{position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:#fff;z-index:2;pointer-events:none;box-shadow:0 0 0 1px #0002}
+.ba .knob{position:absolute;top:50%;left:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:#fff;border:2px solid var(--green);z-index:3;pointer-events:none;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--green);font-size:15px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:4}
+.hint{font-size:16px;color:var(--muted);margin-top:10px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.reviews{display:grid;grid-template-columns:1fr;gap:20px}
+blockquote{background:var(--tan);border-left:4px solid var(--green);padding:18px 20px;font-size:19px}
+blockquote footer{font-size:15px;color:var(--muted);margin-top:8px}
+ol.steps{padding-left:26px}
+ol.steps li{margin-bottom:12px;padding-left:6px}
+ol.steps b{color:var(--green-dark)}
+form{display:grid;gap:14px;max-width:620px}
+label{font-weight:700;font-size:18px}
+input[type=text],input[type=tel],textarea{width:100%;padding:14px;font-size:19px;border:2px solid #b9b3a5;border-radius:6px;font-family:inherit;margin-top:4px}
+fieldset{border:2px solid #b9b3a5;border-radius:6px;padding:12px 16px}
+legend{font-weight:700;font-size:18px;padding:0 6px}
+.check{display:flex;align-items:center;gap:10px;padding:6px 0;font-size:18px}
+.check input{width:24px;height:24px}
+.info{display:grid;grid-template-columns:1fr;gap:18px;margin-top:30px}
+.info div{background:var(--tan);padding:18px;border-radius:6px}
+.site-footer{background:var(--green-dark);color:#e8ede9;padding:28px 0;font-size:16px}
+.callbar{position:fixed;left:0;right:0;bottom:0;background:var(--green);padding:10px;text-align:center;z-index:20;box-shadow:0 -2px 8px #0003}
+.callbar a{color:#fff;font-weight:700;font-size:20px;text-decoration:none;display:block}
+@media(min-width:800px){.hero .wrap{grid-template-columns:1.1fr 1fr}.services{grid-template-columns:1fr 1fr}.reviews{grid-template-columns:1fr 1fr 1fr}.info{grid-template-columns:1fr 1fr 1fr}.gallery{grid-template-columns:1fr 1fr 1fr}.callbar{display:none}}
+@media(max-width:799px){nav{display:none}body{padding-bottom:60px}}
+</style></head><body>
+<div class="demo">Sample website prepared for Over The Top Barbershop by an independent San Antonio web designer. Not the company's official site.</div>
+<div class="topbar"><div class="wrap"><span>10151 Culebra Rd, Suite 105 · Open 7 days</span><a href="tel:+12103143210">Call (210) 314-3210</a></div></div>
+<header><div class="wrap"><div class="brand">Over The Top<small>Barbershop on Culebra Rd</small></div>
+<nav><a href="#services">Services</a><a href="#work">Haircuts</a><a href="#reviews">Reviews</a><a href="#contact">Book</a></nav></div></header>
+<div class="hero"><div class="wrap"><div>
+ <div class="stars" aria-hidden="true">★★★★★</div><div class="rating">Rated 4.9 out of 5 from 727 Google reviews</div>
+ <h1>Clean fades and friendly barbers on Culebra Rd</h1><p>Fades, beard trims and first haircuts for kids. A clean, welcoming shop for everyone.</p>
+ <div class="actions"><a class="btn" href="tel:+12103143210">Call (210) 314-3210</a><a class="btn outline" href="#contact">Book a haircut</a></div>
+</div><div class="photo" data-photo="hero">Photo of the shop or a fresh fade</div></div></div>
+<section id="services"><div class="wrap"><h2>What we do</h2><p class="lead">Cuts for men and kids of every age.</p><div class="services"><div class="service"><h3>Fades</h3><p>Low, mid, high and skin fades, done carefully.</p></div><div class="service"><h3>Beard trims</h3><p>Shaping and line-ups to finish the look.</p></div><div class="service"><h3>Kids&#x27; haircuts</h3><p>Patient barbers, including for a child&#x27;s very first haircut.</p></div><div class="service"><h3>Fix-ups</h3><p>Bad cut somewhere else? We&#x27;ll help fix it.</p></div></div></div></section>
+<section id="work"><div class="wrap"><h2>Recent haircuts</h2><p class="lead">Photos of cuts done in the shop.</p>
+ <div class="gallery"><div class="photo" data-photo="g1">Haircut photo</div><div class="photo" data-photo="g2">Haircut photo</div><div class="photo" data-photo="g3">Haircut photo</div></div></div></section>
+<section id="reviews"><div class="wrap"><h2>What customers say</h2><p class="lead">From Over The Top Barbershop's Google reviews.</p><div class="reviews"><blockquote>"Byron gave me the best fade I&#x27;ve had in San Antonio."<footer>Google review</footer></blockquote><blockquote>"Shout out to Raul for giving my son his very first haircut!!"<footer>Google review</footer></blockquote><blockquote>"This is my first time coming here, and they were very respectful and friendly."<footer>Google review</footer></blockquote></div></div></section>
+<section><div class="wrap"><h2>How it works</h2><ol class="steps"><li><b>Call or send the form below.</b> Tell us the day and the cut you want.</li><li><b>Come in.</b> 10151 Culebra Rd, Suite 105.</li><li><b>Leave looking sharp.</b> Ask for a barber by name or take the next one available.</li></ol></div></section>
+<section id="contact"><div class="wrap"><h2>Book a haircut</h2>
+ <p class="lead">Fill this out and the shop will get back to you. Prefer to talk? Call <a href="tel:+12103143210">(210) 314-3210</a>.</p>
+ <form id="qf"><label>Your name<input type="text" required></label><label>Phone number<input type="tel" required></label>
+  <fieldset><legend>What would you like?</legend><label class="check"><input type="checkbox"> Haircut</label><label class="check"><input type="checkbox"> Fade</label><label class="check"><input type="checkbox"> Beard trim</label><label class="check"><input type="checkbox"> Kid&#x27;s haircut</label><label class="check"><input type="checkbox"> Haircut and beard</label></fieldset>
+  <label>Anything else we should know? (optional)<textarea rows="4"></textarea></label><button class="btn" type="submit">Send my request</button></form>
+ <div class="info"><div><h3>Phone</h3><a href="tel:+12103143210">(210) 314-3210</a></div><div><h3>Hours</h3>Mon–Sat 10 AM – 7 PM<br>Sun 11 AM – 4 PM</div><div><h3>Location</h3>10151 Culebra Rd, Suite 105, San Antonio, TX 78251</div></div>
+</div></section>
+<footer class="site-footer"><div class="wrap">© Over The Top Barbershop · San Antonio, Texas</div></footer>
+<div class="callbar"><a href="tel:+12103143210">Call (210) 314-3210</a></div>
 <script>
-const HOURS=[[660, 960], [600, 1140], [600, 1140], [600, 1140], [600, 1140], [600, 1140], [600, 1140]];
-(function(){const b=document.getElementById('openb');if(!b)return;const n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));const h=HOURS[n.getDay()];const m=n.getHours()*60+n.getMinutes();const o=h&&m>=h[0]&&m<h[1];b.classList.toggle('open',!!o);b.lastChild.textContent=o?' Open now':' Closed now';})();
-document.getElementById('qf').onsubmit=e=>{e.preventDefault();e.target.innerHTML='<p><b>Demo only:</b> on the live site, this request would go straight to the shop by text and email.</p>'};
-function toForm(t){const q=document.getElementById('qmsg');q.value=t}
-
-const C={fade:1,top:'med',line:false,beard:false,barber:'First available'};const FN=['Low fade','Mid fade','High fade','Skin fade'];
-const TOPS={short:'M100 150 C100 100 160 75 215 78 C265 82 292 112 290 150 C250 132 160 126 100 150Z',med:'M100 150 C95 80 160 45 215 50 C275 55 305 100 290 150 C250 118 160 108 100 150Z',long:'M98 160 C80 60 165 25 225 35 C300 45 320 120 290 160 C250 110 150 100 98 160Z'};
-function upd(){const st=[[.18,.45],[.3,.6],[.45,.75],[.6,.9]][C.fade];document.getElementById('f1').setAttribute('offset',st[0]);document.getElementById('f2').setAttribute('offset',st[1]);
- document.getElementById('f0').setAttribute('stop-color',C.fade===3?'#e0b48f':'#c7a07f');
- document.getElementById('top').setAttribute('d',TOPS[C.top]);document.getElementById('line').setAttribute('opacity',C.line?1:0);document.getElementById('beard').setAttribute('opacity',C.beard?.95:0);
- document.getElementById('sum').innerHTML=`<b>Your cut:</b> ${FN[C.fade]}, ${({short:'short',med:'textured',long:'longer'})[C.top]} top${C.line?', line-up':''}${C.beard?', beard trim':''}, with ${C.barber}`}
-document.getElementById('fade').oninput=e=>{C.fade=+e.target.value;upd()};
-document.querySelectorAll('#topl button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#topl button').forEach(o=>o.classList.toggle('on',o===b));C.top=b.dataset.v;upd()});
-document.querySelectorAll('#ext button').forEach(b=>b.onclick=()=>{b.classList.toggle('on');C[b.dataset.v]=b.classList.contains('on');upd()});
-document.querySelectorAll('#brb button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#brb button').forEach(o=>o.classList.toggle('on',o===b));C.barber=b.dataset.v;upd()});
-upd();
-
-</script>
-<script>
-(()=>{const bar=document.createElement('div');bar.className='progress';document.body.appendChild(bar);
-addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
-addEventListener('scroll',()=>{const f=document.querySelector('.float');if(f)f.classList.toggle('show',scrollY>innerHeight*.7)},{passive:true});
-const sel='section h2,section .lead,.card,.prob,.ba,.dash,.chips,.col,.yardmap,.zones,.studio,.stat,.stp,form';
-const els=[...document.querySelectorAll(sel)];els.forEach(e=>e.classList.add('reveal'));
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const sib=[...e.target.parentElement.children].indexOf(e.target);e.target.style.transitionDelay=Math.min(sib,6)*70+'ms';e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-els.forEach(e=>io.observe(e));
-const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=parseFloat(el.dataset.count),dec=+el.dataset.dec||0,suf=el.dataset.suf||'';let t0=null;
- const step=t=>{t0=t0||t;const p=Math.min((t-t0)/1400,1),v=end*(1-Math.pow(1-p,3));el.textContent=v.toFixed(dec)+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step);co.unobserve(el)}),{threshold:.6});
-document.querySelectorAll('[data-count]').forEach(e=>co.observe(e));
-const art=document.querySelector('.heroart');if(art&&matchMedia('(pointer:fine)').matches){art.parentElement.addEventListener('mousemove',e=>{const r=art.getBoundingClientRect(),x=(e.clientX-r.left-r.width/2)/r.width,y=(e.clientY-r.top-r.height/2)/r.height;art.style.transform=`perspective(900px) rotateY(${x*6}deg) rotateX(${-y*6}deg)`});art.parentElement.addEventListener('mouseleave',()=>art.style.transform='')}
-})();
-</script>
-</body></html>
+// Real photos go here (file names in the same folder). Empty = labeled placeholder.
+var PHOTOS={hero:"",before:"",after:"",g1:"",g2:"",g3:""};
+document.querySelectorAll('[data-photo]').forEach(function(el){var src=PHOTOS[el.getAttribute('data-photo')];if(src){el.textContent='';var i=new Image();i.src=src;i.alt='Over The Top Barbershop photo';el.appendChild(i)}});
+var r=document.getElementById('baRange');if(r){var b=document.getElementById('before'),bar=document.getElementById('bar'),k=document.getElementById('knob');
+function upd(){b.style.clipPath='inset(0 '+(100-r.value)+'% 0 0)';bar.style.left=k.style.left=r.value+'%'}r.addEventListener('input',upd);upd()}
+document.getElementById('qf').onsubmit=function(e){e.preventDefault();this.innerHTML='<p><b>This is a sample.</b> On the real site, your request would be sent straight to the shop.</p>'};
+</script></body></html>

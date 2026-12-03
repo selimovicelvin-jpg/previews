@@ -1,233 +1,105 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>Grenstone Landscaping &amp; Masonry | San Antonio — concept preview</title>
-<style>
-:root{--stone:#3b3a36;--sand:#f4efe7;--bronze:#8a6f4d;--moss:#5d6b3f;--ink:#26241f}
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Grenstone Landscaping &amp; Masonry | San Antonio, TX</title><style>
+:root{--green:#5a4630;--green-dark:#3d2f20;--tan:#f5f1ea;--line:#ddd8cc;--text:#1f2420;--muted:#4d554f}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Avenir Next",-apple-system,"Segoe UI",sans-serif;background:var(--sand);color:var(--ink);line-height:1.6}
-h1,h2,h3{font-family:"Palatino Linotype",Palatino,"Book Antiqua",serif;font-weight:500}
-.demo{background:#fff7d6;color:#5c4400;font-size:13px;text-align:center;padding:8px 12px}
-header{position:sticky;top:0;z-index:20;background:var(--sand);border-bottom:1px solid #0001;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw}
-header b{font-family:Palatino,serif;font-size:20px;letter-spacing:2px;text-transform:uppercase}
-.btn{display:inline-block;background:var(--stone);color:#fff;text-decoration:none;border:0;padding:12px 20px;border-radius:4px;font-weight:600;letter-spacing:.5px;cursor:pointer;font-size:15px}
-.btn.lt{background:var(--bronze)}
-.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center;padding:56px 5vw}
-.hero h1{font-size:clamp(36px,6vw,62px);line-height:1.05}
-.hero p{margin:16px 0 22px;font-size:18px;opacity:.8;max-width:480px}
-.eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:12px;color:var(--bronze);font-weight:700;margin-bottom:12px}
-.stonewall{aspect-ratio:1;border-radius:6px;background:
- radial-gradient(circle at 20% 30%,#b9a88d 0 14%,transparent 15%),radial-gradient(circle at 62% 22%,#a89577 0 17%,transparent 18%),
- radial-gradient(circle at 40% 62%,#c4b59a 0 19%,transparent 20%),radial-gradient(circle at 82% 60%,#9e8b6e 0 15%,transparent 16%),
- radial-gradient(circle at 15% 85%,#ab9a7e 0 13%,transparent 14%),radial-gradient(circle at 70% 90%,#bfae92 0 14%,transparent 15%),#6f6455;box-shadow:inset 0 0 40px #0006}
-section{padding:56px 5vw}
-h2{font-size:clamp(30px,5vw,42px);margin-bottom:8px}
-.lead{opacity:.75;max-width:620px;margin-bottom:24px}
-/* designer */
-.studio{display:grid;grid-template-columns:1.5fr 1fr;gap:20px;align-items:start}
-.canvas{border-radius:8px;overflow:hidden;box-shadow:0 16px 40px #0003;position:relative}
-.canvas svg{display:block;width:100%;transition:filter .6s}
-.panel{background:#fff;border-radius:8px;padding:20px}
-.panel h3{font-size:18px;margin:4px 0 10px}
-.opts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
-.opt{border:1.5px solid #d6cfc2;background:#fff;padding:8px 12px;border-radius:4px;cursor:pointer;font:inherit;font-size:14px}
-.opt.on{background:var(--stone);color:#fff;border-color:var(--stone)}
-.sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
-.night{display:flex;align-items:center;gap:10px;font-weight:600;cursor:pointer}
-.tog{width:52px;height:28px;border-radius:99px;background:#d6cfc2;position:relative;transition:.3s}
-.tog:after{content:"☀️";position:absolute;top:2px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:13px;transition:.3s}
-.night.on .tog{background:#1c2340}.night.on .tog:after{left:25px;content:"🌙"}
-.summary{margin-top:14px;padding:14px;background:var(--sand);border-radius:6px;font-size:15px}
-.f{transition:opacity .45s}
-.f.off{opacity:0}
-.glow{opacity:0;transition:opacity .6s}
-.isnight .glow.lit{opacity:1}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.card{background:#fff;padding:22px;border-radius:6px;border-top:3px solid var(--bronze)}
-.card h3{font-size:20px;margin-bottom:4px}
-form{display:grid;gap:10px;max-width:560px}
-input,textarea{padding:13px;border:1px solid #d6cfc2;border-radius:4px;font:inherit;background:#fff}
-footer{background:var(--stone);color:#fffc;padding:26px 5vw;font-size:14px}
-.float{position:fixed;right:14px;bottom:14px;z-index:30;box-shadow:0 6px 18px #0005}
-@media(min-width:860px){.float{display:none}}
-@media(max-width:860px){.hero,.studio{grid-template-columns:1fr}.stonewall{display:none}}
-:root{--acc:var(--bronze)}
-.stone{animation:drop .7s cubic-bezier(.3,1.4,.5,1) both;transform-box:fill-box}
-@keyframes drop{from{transform:translateY(-260px);opacity:0}to{transform:none;opacity:1}}
-.vine{stroke-dasharray:260;stroke-dashoffset:260;animation:draw 2s ease-out 2.6s forwards}@keyframes draw{to{stroke-dashoffset:0}}
-.leaves{opacity:0;animation:fadein 1s ease 3.6s forwards}@keyframes fadein{to{opacity:1}}
-.glowp{animation:glowp 3s ease-in-out infinite}@keyframes glowp{50%{opacity:.45}}
-.stat{background:#fff}.stat b{font-size:clamp(28px,4vw,40px)}
-.heroart{display:block!important}
-.float{opacity:0;transform:translateY(20px);pointer-events:none;transition:.3s}.float.show{opacity:1;transform:none;pointer-events:auto}
-/* ===== life layer ===== */
 html{scroll-behavior:smooth}
-.progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--acc);z-index:50}
-.nav{display:none;gap:26px}
-.nav a{color:inherit;text-decoration:none;font-weight:600;font-size:15px;opacity:.8;position:relative}
-.nav a:after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--acc);transition:width .25s}
-.nav a:hover{opacity:1}.nav a:hover:after{width:100%}
-.btn{transition:transform .18s,box-shadow .18s,filter .18s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0003;filter:brightness(1.05)}
-.card,.prob,.light,.opt,.chip,.col{transition:transform .25s,box-shadow .25s,border-color .2s,background .2s}
-.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px #0002}
-.hero2{display:grid;grid-template-columns:1fr;gap:34px;align-items:center}
-.heroart{position:relative;max-width:560px;width:100%;justify-self:center}
-.heroart svg{width:100%;height:auto;display:block;border-radius:22px;box-shadow:0 24px 60px #0004}
-.chipf{position:absolute;background:#fff;color:#1d1d1f;font-weight:700;font-size:14px;padding:9px 14px;border-radius:12px;box-shadow:0 10px 24px #0003;animation:bob 4s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-8px)}}
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;padding:28px 5vw}
-.stat{text-align:center;padding:18px 10px;border-radius:14px}
-.stat b{display:block;font-size:clamp(30px,5vw,44px);line-height:1;color:var(--acc)}
-.stat span{font-size:14px;opacity:.75}
-.steps{display:grid;grid-template-columns:1fr;gap:16px;counter-reset:s}
-.stp{position:relative;padding:22px 20px 20px 70px;border-radius:14px}
-.stp:before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:20px;width:36px;height:36px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-weight:800}
-.stp h3{margin-bottom:4px}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
-.spin{animation:spin 24s linear infinite;transform-box:fill-box;transform-origin:center}
-@keyframes spin{to{transform:rotate(360deg)}}
-@media(min-width:700px){.stats{grid-template-columns:repeat(4,1fr)}.steps{grid-template-columns:repeat(4,1fr)}.stp{padding:70px 20px 22px}.stp:before{top:20px}}
-@media(min-width:960px){
- .nav{display:flex}
- .hero2{grid-template-columns:1.05fr 1fr}
- header,section,.hero,.stats,footer{padding-left:max(5vw,calc((100vw - 1180px)/2));padding-right:max(5vw,calc((100vw - 1180px)/2))}
- .hero{padding-top:80px;padding-bottom:80px}
-}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+body{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;font-size:19px;line-height:1.6;color:var(--text);background:#fff}
+a{color:var(--green)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.demo{background:#fff7d6;color:#5c4400;font-size:14px;text-align:center;padding:8px 12px}
+.topbar{background:var(--green-dark);color:#fff;font-size:17px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.topbar a{color:#fff;font-weight:700;text-decoration:none}
+header{border-bottom:1px solid var(--line);background:#fff}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px;gap:16px}
+.brand{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:700;color:var(--green-dark);line-height:1.2}
+.brand small{display:block;font-family:inherit;font-size:15px;font-weight:400;color:var(--muted)}
+nav a{margin-left:22px;text-decoration:none;color:var(--text);font-size:17px}
+nav a:hover{text-decoration:underline}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:700;font-size:19px;padding:15px 26px;border-radius:6px;border:2px solid var(--green);cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--green-dark)}
+.btn.outline{background:#fff;color:var(--green)}
+.hero{background:var(--tan);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1fr;gap:32px;padding-top:48px;padding-bottom:48px;align-items:center}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--green-dark);line-height:1.2}
+h1{font-size:clamp(34px,5vw,48px)}
+h2{font-size:clamp(28px,4vw,36px);margin-bottom:12px}
+h3{font-size:23px;margin-bottom:6px}
+.hero p{font-size:21px;color:var(--muted);margin:16px 0 26px;max-width:560px}
+.stars{color:#b7791f;font-size:22px;letter-spacing:2px}
+.rating{font-size:18px;color:var(--muted);margin-bottom:14px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.photo{background:#e7e3d8;border:1px solid var(--line);border-radius:8px;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;text-align:center;color:#6b6457;font-size:16px;padding:20px;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+.lead{color:var(--muted);max-width:680px;margin-bottom:28px}
+.services{display:grid;grid-template-columns:1fr;gap:22px}
+.service{border-top:4px solid var(--green);padding-top:14px}
+.service p{color:var(--muted)}
+.ba{position:relative;max-width:900px;aspect-ratio:4/3;border-radius:8px;overflow:hidden;border:1px solid var(--line);background:#e7e3d8;user-select:none;touch-action:none}
+.ba .layer{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-size:17px;color:#6b6457;padding:30px}
+.ba .layer img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .before{background:#d9d2c2;clip-path:inset(0 50% 0 0)}
+.ba .label{position:absolute;top:12px;background:#fff;color:var(--text);font-size:15px;font-weight:700;padding:4px 10px;border-radius:4px;z-index:2}
+.ba .bar{position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:#fff;z-index:2;pointer-events:none;box-shadow:0 0 0 1px #0002}
+.ba .knob{position:absolute;top:50%;left:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:#fff;border:2px solid var(--green);z-index:3;pointer-events:none;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--green);font-size:15px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:4}
+.hint{font-size:16px;color:var(--muted);margin-top:10px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.reviews{display:grid;grid-template-columns:1fr;gap:20px}
+blockquote{background:var(--tan);border-left:4px solid var(--green);padding:18px 20px;font-size:19px}
+blockquote footer{font-size:15px;color:var(--muted);margin-top:8px}
+ol.steps{padding-left:26px}
+ol.steps li{margin-bottom:12px;padding-left:6px}
+ol.steps b{color:var(--green-dark)}
+form{display:grid;gap:14px;max-width:620px}
+label{font-weight:700;font-size:18px}
+input[type=text],input[type=tel],textarea{width:100%;padding:14px;font-size:19px;border:2px solid #b9b3a5;border-radius:6px;font-family:inherit;margin-top:4px}
+fieldset{border:2px solid #b9b3a5;border-radius:6px;padding:12px 16px}
+legend{font-weight:700;font-size:18px;padding:0 6px}
+.check{display:flex;align-items:center;gap:10px;padding:6px 0;font-size:18px}
+.check input{width:24px;height:24px}
+.info{display:grid;grid-template-columns:1fr;gap:18px;margin-top:30px}
+.info div{background:var(--tan);padding:18px;border-radius:6px}
+.site-footer{background:var(--green-dark);color:#e8ede9;padding:28px 0;font-size:16px}
+.callbar{position:fixed;left:0;right:0;bottom:0;background:var(--green);padding:10px;text-align:center;z-index:20;box-shadow:0 -2px 8px #0003}
+.callbar a{color:#fff;font-weight:700;font-size:20px;text-decoration:none;display:block}
+@media(min-width:800px){.hero .wrap{grid-template-columns:1.1fr 1fr}.services{grid-template-columns:1fr 1fr}.reviews{grid-template-columns:1fr 1fr 1fr}.info{grid-template-columns:1fr 1fr 1fr}.gallery{grid-template-columns:1fr 1fr 1fr}.callbar{display:none}}
+@media(max-width:799px){nav{display:none}body{padding-bottom:60px}}
 </style></head><body>
-<div class="demo">Concept preview prepared for Grenstone Landscaping &amp; Masonry by an independent San Antonio web designer. Not the business's official website.</div>
-<header><b>Grenstone</b><nav class="nav"><a href="#studio">Design your yard</a><a href="#craft">Craft</a><a href="#process">Process</a><a href="#quote">Estimate</a></nav><a class="btn" href="tel:+12105375876">(210) 537-5876</a></header>
-
-<div class="hero">
- <div><div class="eyebrow">Landscaping &amp; Masonry · San Antonio · ★ 5.0 from 45 reviews</div>
- <h1>Outdoor spaces, set in stone.</h1>
- <p>Flagstone, patios, pergolas and landscapes, designed and built by owners Carlos and Jonathan.</p>
- <a class="btn lt" href="#studio">Design your backyard</a></div>
- <div class="heroart"><svg viewBox="0 0 500 400">
-<defs><linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9d8bd"/><stop offset="1" stop-color="#f6efe3"/></linearGradient><radialGradient id="lamp"><stop offset="0" stop-color="#ffd27a" stop-opacity=".9"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient></defs>
-<rect width="500" height="400" fill="url(#gs)"/>
-<circle cx="390" cy="90" r="46" fill="#f3c98b" opacity=".6"/>
-<rect x="0" y="348" width="500" height="52" fill="#7d9a5a"/>
-<g stroke="#4d3a2a" stroke-width="2" opacity=".25"><line x1="20" y1="348" x2="480" y2="348"/></g>
-<rect class="stone" style="animation-delay:0.00s" x="42" y="300" width="80" height="48" rx="10" fill="#a89577"/><rect class="stone" style="animation-delay:0.12s" x="126" y="300" width="85" height="48" rx="10" fill="#bfae92"/><rect class="stone" style="animation-delay:0.24s" x="215" y="300" width="63" height="48" rx="10" fill="#b9a88d"/><rect class="stone" style="animation-delay:0.36s" x="282" y="300" width="66" height="48" rx="10" fill="#c4b59a"/><rect class="stone" style="animation-delay:0.48s" x="352" y="300" width="63" height="48" rx="10" fill="#ab9a7e"/><rect class="stone" style="animation-delay:0.60s" x="419" y="300" width="39" height="48" rx="10" fill="#b9a88d"/><rect class="stone" style="animation-delay:0.72s" x="18" y="248" width="65" height="48" rx="10" fill="#9e8b6e"/><rect class="stone" style="animation-delay:0.84s" x="87" y="248" width="86" height="48" rx="10" fill="#b9a88d"/><rect class="stone" style="animation-delay:0.96s" x="177" y="248" width="75" height="48" rx="10" fill="#b9a88d"/><rect class="stone" style="animation-delay:1.08s" x="256" y="248" width="87" height="48" rx="10" fill="#b9a88d"/><rect class="stone" style="animation-delay:1.20s" x="347" y="248" width="67" height="48" rx="10" fill="#a89577"/><rect class="stone" style="animation-delay:1.32s" x="418" y="248" width="40" height="48" rx="10" fill="#ab9a7e"/><rect class="stone" style="animation-delay:1.44s" x="42" y="196" width="85" height="48" rx="10" fill="#b9a88d"/><rect class="stone" style="animation-delay:1.56s" x="131" y="196" width="74" height="48" rx="10" fill="#b9a88d"/><rect class="stone" style="animation-delay:1.68s" x="209" y="196" width="68" height="48" rx="10" fill="#c4b59a"/><rect class="stone" style="animation-delay:1.80s" x="281" y="196" width="86" height="48" rx="10" fill="#a89577"/><rect class="stone" style="animation-delay:1.92s" x="371" y="196" width="67" height="48" rx="10" fill="#ab9a7e"/>
-<path class="vine" d="M70 196 C60 150 100 130 90 90 C82 60 110 40 120 30" stroke="#5d6b3f" stroke-width="5" fill="none" stroke-linecap="round"/>
-<g class="leaves" fill="#6f8a45"><ellipse cx="80" cy="150" rx="12" ry="6" transform="rotate(-30 80 150)"/><ellipse cx="100" cy="112" rx="12" ry="6" transform="rotate(30 100 112)"/><ellipse cx="88" cy="75" rx="11" ry="5" transform="rotate(-25 88 75)"/><ellipse cx="114" cy="44" rx="10" ry="5" transform="rotate(25 114 44)"/></g>
-<g transform="translate(400 150)"><rect x="-4" y="0" width="8" height="46" fill="#3b3a36"/><rect x="-14" y="-24" width="28" height="26" rx="4" fill="#3b3a36"/><rect x="-9" y="-19" width="18" height="16" fill="#ffe2a0"/><circle class="glowp" r="60" cy="-10" fill="url(#lamp)"/></g>
-</svg><div class="chipf" style="left:-10px;top:24px">★ 5.0 · 45 reviews</div><div class="chipf" style="right:-8px;bottom:24px;animation-delay:-2s">Flagstone · Patios · Pergolas</div></div>
-</div>
-
-<div class="stats" style="background:#f4efe7"><div class="stat"><b data-count="5.0" data-dec="1">5.0</b><span>Google rating</span></div><div class="stat"><b data-count="45">45</b><span>Google reviews</span></div><div class="stat"><b >2</b><span>owners: Carlos &amp; Jonathan</span></div><div class="stat"><b >Res + Com</b><span>homes &amp; businesses</span></div></div>
-<section id="studio" style="background:#ebe4d8">
- <h2>Design your backyard</h2>
- <p class="lead">Pick a stone and the features you want, then switch to night to see the lighting. When you're done, send the design to Carlos and Jonathan.</p>
- <div class="studio">
-  <div class="canvas" id="canvas">
-   <svg viewBox="0 0 800 520" id="yard">
-    <defs>
-     <pattern id="flag" width="90" height="70" patternUnits="userSpaceOnUse"><rect width="90" height="70" fill="#8c7b62"/><path d="M2 2h40l6 30-44 4zM48 3h38v26l-32 6zM4 40l46-4 6 32H4zM58 36l30-4v36H62z" fill="#c4ae8c"/><path d="M10 8h20l3 18-24 3z" fill="#b39d7b" opacity=".6"/></pattern>
-     <pattern id="paver" width="60" height="30" patternUnits="userSpaceOnUse"><rect width="60" height="30" fill="#7a6a5a"/><rect x="2" y="2" width="56" height="12" fill="#b08f74"/><rect x="2" y="16" width="26" height="12" fill="#a5856a"/><rect x="32" y="16" width="26" height="12" fill="#b9997e"/></pattern>
-     <pattern id="cut" width="80" height="80" patternUnits="userSpaceOnUse"><rect width="80" height="80" fill="#9c9790"/><rect x="2" y="2" width="36" height="36" fill="#d2cbc0"/><rect x="42" y="2" width="36" height="36" fill="#c8c1b5"/><rect x="2" y="42" width="36" height="36" fill="#c4bdb1"/><rect x="42" y="42" width="36" height="36" fill="#d8d1c6"/></pattern>
-     <radialGradient id="lg"><stop offset="0" stop-color="#ffd97a" stop-opacity=".9"/><stop offset="1" stop-color="#ffd97a" stop-opacity="0"/></radialGradient>
-     <radialGradient id="fg"><stop offset="0" stop-color="#ff9a3c" stop-opacity=".95"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient>
-    </defs>
-    <rect width="800" height="520" fill="#7da35c"/>
-    <rect width="800" height="70" fill="#d9cdb8"/><rect y="60" width="800" height="14" fill="#a99a80"/>
-    <text x="400" y="42" text-anchor="middle" font-family="Palatino" font-size="20" fill="#6b5e4b">HOUSE</text>
-    <rect x="0" y="0" width="800" height="520" fill="none" stroke="#6b5640" stroke-width="16"/>
-    <!-- patio -->
-    <path id="patio" d="M200 74h400v170q-200 60-400 0z" fill="url(#flag)" stroke="#5e5345" stroke-width="3"/>
-    <!-- path -->
-    <g fill="#c4ae8c" stroke="#8c7b62" stroke-width="2"><ellipse cx="400" cy="300" rx="34" ry="16"/><ellipse cx="380" cy="350" rx="30" ry="14"/><ellipse cx="405" cy="398" rx="32" ry="15"/><ellipse cx="385" cy="445" rx="30" ry="14"/></g>
-    <!-- features -->
-    <g class="f" data-f="pergola"><rect x="215" y="88" width="170" height="130" fill="none" stroke="#5a3f2a" stroke-width="10"/><g stroke="#7a5a3c" stroke-width="6"><line x1="215" y1="110" x2="385" y2="110"/><line x1="215" y1="135" x2="385" y2="135"/><line x1="215" y1="160" x2="385" y2="160"/><line x1="215" y1="185" x2="385" y2="185"/></g><rect x="255" y="125" width="90" height="50" rx="6" fill="#efe6d4" stroke="#7a5a3c" stroke-width="3"/></g>
-    <g class="f" data-f="fire"><circle cx="520" cy="170" r="46" fill="url(#cut)" stroke="#5e5345" stroke-width="5"/><circle cx="520" cy="170" r="26" fill="#2b2622"/><circle cx="520" cy="170" r="60" fill="url(#fg)" class="glow lit"/><g fill="#7a5a3c"><rect x="455" y="235" width="40" height="22" rx="4"/><rect x="545" y="235" width="40" height="22" rx="4"/></g></g>
-    <g class="f" data-f="beds"><path d="M30 120q40 -20 120 0v360q-80 20 -120 0z" fill="#6b4a33" stroke="url(#cut)" stroke-width="10"/><path d="M770 120q-40 -20 -120 0v360q80 20 120 0z" fill="#6b4a33" stroke="url(#cut)" stroke-width="10"/>
-      <g fill="#3f6b33"><circle cx="70" cy="170" r="20"/><circle cx="105" cy="250" r="24"/><circle cx="70" cy="340" r="20"/><circle cx="105" cy="420" r="22"/><circle cx="730" cy="170" r="20"/><circle cx="695" cy="250" r="24"/><circle cx="730" cy="340" r="20"/><circle cx="695" cy="420" r="22"/></g>
-      <g fill="#e46aa0"><circle cx="78" cy="165" r="5"/><circle cx="98" cy="245" r="5"/><circle cx="722" cy="335" r="5"/><circle cx="702" cy="415" r="5"/></g><g fill="#f2c94c"><circle cx="64" cy="345" r="5"/><circle cx="736" cy="165" r="5"/></g></g>
-    <g class="f" data-f="wall"><path d="M170 500q230 -90 460 0" fill="none" stroke="url(#cut)" stroke-width="26"/><path d="M170 500q230 -90 460 0" fill="none" stroke="#5e5345" stroke-width="2"/></g>
-    <g class="f" data-f="lights"><g fill="#fff3c4"><circle cx="400" cy="300" r="4"/><circle cx="380" cy="350" r="4"/><circle cx="405" cy="398" r="4"/><circle cx="385" cy="445" r="4"/><circle cx="210" cy="250" r="5"/><circle cx="590" cy="250" r="5"/></g>
-      <g class="glow lit"><circle cx="440" cy="300" r="40" fill="url(#lg)"/><circle cx="340" cy="350" r="40" fill="url(#lg)"/><circle cx="445" cy="398" r="40" fill="url(#lg)"/><circle cx="345" cy="445" r="40" fill="url(#lg)"/><circle cx="210" cy="250" r="60" fill="url(#lg)"/><circle cx="590" cy="250" r="60" fill="url(#lg)"/><rect x="215" y="88" width="170" height="130" fill="url(#lg)" opacity=".5"/></g></g>
-    <rect id="dark" width="800" height="520" fill="#0b1230" opacity="0" style="transition:opacity .6s;pointer-events:none;mix-blend-mode:multiply"/>
-   </svg>
-  </div>
-  <div class="panel">
-   <h3>1 · Patio stone</h3>
-   <div class="opts" id="stone">
-    <button class="opt on" data-s="flag"><span class="sw" style="background:#c4ae8c"></span>Flagstone</button>
-    <button class="opt" data-s="cut"><span class="sw" style="background:#d2cbc0"></span>Cut stone</button>
-    <button class="opt" data-s="paver"><span class="sw" style="background:#b08f74"></span>Pavers</button>
-   </div>
-   <h3>2 · Features</h3>
-   <div class="opts" id="feats">
-    <button class="opt on" data-f="pergola">Pergola</button><button class="opt on" data-f="fire">Fire pit</button><button class="opt on" data-f="beds">Stone-edged beds</button><button class="opt" data-f="wall">Retaining wall</button><button class="opt on" data-f="lights">Landscape lighting</button>
-   </div>
-   <h3>3 · See it at night</h3>
-   <div class="night" id="night"><div class="tog"></div><span>Day / night</span></div>
-   <div class="summary" id="sum"></div><br>
-   <a class="btn lt" href="#quote" id="send">Send this design</a>
-  </div>
- </div>
- <p style="font-size:13px;opacity:.6;margin-top:12px">Illustration only. The live site would include a gallery of Grenstone's real projects.</p>
-</section>
-
-<section id="craft">
- <h2>Craft</h2><br>
- <div class="grid">
-  <div class="card"><h3>Landscape design</h3>Plans for residential and commercial properties.</div>
-  <div class="card"><h3>Flagstone &amp; masonry</h3>Cut-stone walls, borders and raised beds.</div>
-  <div class="card"><h3>Patios, pergolas &amp; decks</h3>Outdoor living spaces, from driveways to cabanas.</div>
-  <div class="card"><h3>Sprinklers &amp; lighting</h3>Irrigation and lighting so the yard looks finished.</div>
- </div>
-</section>
-
-<section id="process" style="background:#f4efe7"><h2>Our process</h2><p class="lead">Simple from the first call to the final walkthrough.</p><div class="steps"><div class="stp" style="background:#fff"><h3>Consultation</h3>Carlos or Jonathan visits and listens to your ideas.</div><div class="stp" style="background:#fff"><h3>Design &amp; quote</h3>You get a clear plan for the stone, plants and layout.</div><div class="stp" style="background:#fff"><h3>Build</h3>Masonry, patios and plantings done carefully.</div><div class="stp" style="background:#fff"><h3>Final walkthrough</h3>Nothing is done until you're happy with it.</div></div></section>
-<section id="quote" style="background:#ebe4d8">
- <h2>Request an estimate</h2><p class="lead">Your design choices are added below automatically.</p>
- <form id="qf"><input placeholder="Your name" required><input type="tel" placeholder="Phone" required><input placeholder="Neighborhood or ZIP">
- <textarea id="qmsg" rows="5"></textarea><button class="btn">Send to Carlos &amp; Jonathan</button></form>
- <br><div class="grid"><div class="card"><h3>Hours</h3>Mon 8:30–4 · Tue–Fri 9–4</div><div class="card"><h3>Phone</h3><a href="tel:+12105375876">(210) 537-5876</a></div></div>
-</section>
-<footer>© Grenstone Landscaping &amp; Masonry LLC · San Antonio, TX</footer>
-<a class="btn float" href="tel:+12105375876">📞 Call</a>
+<div class="demo">Sample website prepared for Grenstone Landscaping &amp; Masonry by an independent San Antonio web designer. Not the company's official site.</div>
+<div class="topbar"><div class="wrap"><span>Residential and commercial · Mon–Fri</span><a href="tel:+12105375876">Call (210) 537-5876</a></div></div>
+<header><div class="wrap"><div class="brand">Grenstone<small>Landscaping &amp; Masonry</small></div>
+<nav><a href="#services">Services</a><a href="#work">Our work</a><a href="#reviews">Reviews</a><a href="#contact">Estimate</a></nav></div></header>
+<div class="hero"><div class="wrap"><div>
+ <div class="stars" aria-hidden="true">★★★★★</div><div class="rating">Rated 5.0 out of 5 from 45 Google reviews</div>
+ <h1>Stone patios, walls and landscapes built to last</h1><p>Owners Carlos and Jonathan design and build flagstone patios, stone walls, pergolas and complete landscapes across San Antonio.</p>
+ <div class="actions"><a class="btn" href="tel:+12105375876">Call (210) 537-5876</a><a class="btn outline" href="#contact">Request an estimate</a></div>
+</div><div class="photo" data-photo="hero">Photo of a finished Grenstone patio</div></div></div>
+<section id="services"><div class="wrap"><h2>What we do</h2><p class="lead">Design and construction for homes and commercial properties.</p><div class="services"><div class="service"><h3>Landscape design</h3><p>Front and back yard plans, including sloped and tricky lots.</p></div><div class="service"><h3>Flagstone and masonry</h3><p>Cut-stone walls, flower beds, borders and retaining walls.</p></div><div class="service"><h3>Patios, pergolas and decks</h3><p>Outdoor living spaces, from patios and drives to cabanas.</p></div><div class="service"><h3>Sprinklers and lighting</h3><p>Irrigation and landscape lighting to finish the job.</p></div></div></div></section>
+<section id="work"><div class="wrap"><h2>Before and after</h2><p class="lead">Drag the white bar left and right to compare the same job before and after.</p>
+ <div class="ba" id="ba"><div class="layer after" data-photo="after">&quot;After&quot; photo of a real Grenstone project</div><div class="layer before" id="before" data-photo="before">&quot;Before&quot; photo of the same backyard</div>
+  <span class="label" style="left:12px">Before</span><span class="label" style="right:12px">After</span><div class="bar" id="bar"></div><div class="knob" id="knob">Drag</div>
+  <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Compare before and after"></div>
+ <p class="hint">On a phone, slide your finger across the picture.</p><h3 style="margin-top:36px">More recent work</h3><br>
+ <div class="gallery"><div class="photo" data-photo="g1">Project photo</div><div class="photo" data-photo="g2">Project photo</div><div class="photo" data-photo="g3">Project photo</div></div></div></section>
+<section id="reviews"><div class="wrap"><h2>What customers say</h2><p class="lead">From Grenstone's Google reviews.</p><div class="reviews"><blockquote>"They were very professional and know their stuff!"<footer>Google review</footer></blockquote><blockquote>"They never said no to any of our ideas, just figured out a way to make it happen."<footer>Google review</footer></blockquote><blockquote>"Grenstone transformed our backyard into an oasis that we will enjoy for many years to come."<footer>Google review</footer></blockquote></div></div></section>
+<section><div class="wrap"><h2>How it works</h2><ol class="steps"><li><b>Call or send the form below.</b> Tell us about your yard and your ideas.</li><li><b>Visit and plan.</b> Carlos or Jonathan comes out, listens and suggests options.</li><li><b>Build.</b> The crew builds the project and leaves the site clean.</li></ol></div></section>
+<section id="contact"><div class="wrap"><h2>Request an estimate</h2>
+ <p class="lead">Fill this out and Carlos or Jonathan will get back to you. Prefer to talk? Call <a href="tel:+12105375876">(210) 537-5876</a>.</p>
+ <form id="qf"><label>Your name<input type="text" required></label><label>Phone number<input type="tel" required></label>
+  <fieldset><legend>What are you thinking about?</legend><label class="check"><input type="checkbox"> Patio or walkway</label><label class="check"><input type="checkbox"> Stone wall or flower beds</label><label class="check"><input type="checkbox"> Pergola or deck</label><label class="check"><input type="checkbox"> Full landscape design</label><label class="check"><input type="checkbox"> Sprinklers or lighting</label></fieldset>
+  <label>Anything else we should know? (optional)<textarea rows="4"></textarea></label><button class="btn" type="submit">Send my request</button></form>
+ <div class="info"><div><h3>Phone</h3><a href="tel:+12105375876">(210) 537-5876</a></div><div><h3>Hours</h3>Monday 8:30 AM – 4 PM<br>Tue–Fri 9 AM – 4 PM</div><div><h3>Service area</h3>San Antonio and surrounding areas</div></div>
+</div></section>
+<footer class="site-footer"><div class="wrap">© Grenstone Landscaping &amp; Masonry LLC · San Antonio, Texas</div></footer>
+<div class="callbar"><a href="tel:+12105375876">Call (210) 537-5876</a></div>
 <script>
-const stoneNames={flag:'Flagstone',cut:'Cut stone',paver:'Pavers'};let stone='flag';
-const feats={pergola:1,fire:1,beds:1,wall:0,lights:1},fnames={pergola:'pergola',fire:'fire pit',beds:'stone-edged beds',wall:'retaining wall',lights:'landscape lighting'};
-let night=false;
-// lift light glows above the night overlay, keeping them tied to their feature toggle
-const svg=document.getElementById('yard');
-document.querySelectorAll('.glow').forEach(gl=>{const w=document.createElementNS('http://www.w3.org/2000/svg','g');w.setAttribute('class','f');w.dataset.f=gl.closest('.f').dataset.f;w.style.pointerEvents='none';w.appendChild(gl);svg.appendChild(w)});
-function render(){
- document.getElementById('patio').setAttribute('fill',`url(#${stone})`);
- document.querySelectorAll('.f').forEach(g=>g.classList.toggle('off',!feats[g.dataset.f]));
- document.getElementById('dark').setAttribute('opacity',night?.72:0);
- document.getElementById('canvas').classList.toggle('isnight',night);
- const list=Object.keys(feats).filter(k=>feats[k]).map(k=>fnames[k]);
- const txt=`${stoneNames[stone]} patio${list.length?' with '+list.join(', '):''}`;
- document.getElementById('sum').innerHTML='<b>Your design:</b> '+txt;
- document.getElementById('qmsg').value='Backyard idea: '+txt+'.';
- if(night&&!feats.lights)document.getElementById('sum').innerHTML+='<br><small>Tip: add landscape lighting to see what it looks like at night.</small>';
-}
-document.querySelectorAll('#stone .opt').forEach(b=>b.onclick=()=>{stone=b.dataset.s;document.querySelectorAll('#stone .opt').forEach(o=>o.classList.toggle('on',o===b));render()});
-document.querySelectorAll('#feats .opt').forEach(b=>b.onclick=()=>{feats[b.dataset.f]^=1;b.classList.toggle('on');render()});
-document.getElementById('night').onclick=e=>{night=!night;e.currentTarget.classList.toggle('on');render()};
-document.getElementById('qf').onsubmit=e=>{e.preventDefault();e.target.innerHTML='<p><b>Demo only:</b> on the live site, your design and contact info would go straight to Grenstone.</p>'};
-render();
-</script>
-<script>
-(()=>{const bar=document.createElement('div');bar.className='progress';document.body.appendChild(bar);
-addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
-addEventListener('scroll',()=>{const f=document.querySelector('.float');if(f)f.classList.toggle('show',scrollY>innerHeight*.7)},{passive:true});
-const sel='section h2,section .lead,.card,.prob,.ba,.dash,.chips,.col,.yardmap,.zones,.studio,.stat,.stp,form';
-const els=[...document.querySelectorAll(sel)];els.forEach(e=>e.classList.add('reveal'));
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const sib=[...e.target.parentElement.children].indexOf(e.target);e.target.style.transitionDelay=Math.min(sib,6)*70+'ms';e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-els.forEach(e=>io.observe(e));
-const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=parseFloat(el.dataset.count),dec=+el.dataset.dec||0,suf=el.dataset.suf||'';let t0=null;
- const step=t=>{t0=t0||t;const p=Math.min((t-t0)/1400,1),v=end*(1-Math.pow(1-p,3));el.textContent=v.toFixed(dec)+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step);co.unobserve(el)}),{threshold:.6});
-document.querySelectorAll('[data-count]').forEach(e=>co.observe(e));
-const art=document.querySelector('.heroart');if(art&&matchMedia('(pointer:fine)').matches){art.parentElement.addEventListener('mousemove',e=>{const r=art.getBoundingClientRect(),x=(e.clientX-r.left-r.width/2)/r.width,y=(e.clientY-r.top-r.height/2)/r.height;art.style.transform=`perspective(900px) rotateY(${x*6}deg) rotateX(${-y*6}deg)`});art.parentElement.addEventListener('mouseleave',()=>art.style.transform='')}
-})();
-</script>
-</body></html>
+// Real photos go here (file names in the same folder). Empty = labeled placeholder.
+var PHOTOS={hero:"",before:"",after:"",g1:"",g2:"",g3:""};
+document.querySelectorAll('[data-photo]').forEach(function(el){var src=PHOTOS[el.getAttribute('data-photo')];if(src){el.textContent='';var i=new Image();i.src=src;i.alt='Grenstone photo';el.appendChild(i)}});
+var r=document.getElementById('baRange');if(r){var b=document.getElementById('before'),bar=document.getElementById('bar'),k=document.getElementById('knob');
+function upd(){b.style.clipPath='inset(0 '+(100-r.value)+'% 0 0)';bar.style.left=k.style.left=r.value+'%'}r.addEventListener('input',upd);upd()}
+document.getElementById('qf').onsubmit=function(e){e.preventDefault();this.innerHTML='<p><b>This is a sample.</b> On the real site, your request would be sent straight to Carlos or Jonathan.</p>'};
+</script></body></html>

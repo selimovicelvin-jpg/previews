@@ -1,207 +1,101 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>Ace Mobile Mechanic | San Antonio — concept preview</title>
-<style>
-:root{--bg:#0e1013;--panel:#181b20;--line:#2a2f37;--y:#f5b301;--txt:#e9ecf1;--mute:#9aa3ae;--red:#ff4d4d;--amb:#ffb020}
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Ace Mobile Mechanic | San Antonio, TX</title><style>
+:root{--green:#1f3f66;--green-dark:#142a45;--tan:#f2f4f7;--line:#ddd8cc;--text:#1f2420;--muted:#4d554f}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--txt);line-height:1.5}
-.demo{background:#fff7d6;color:#5c4400;font-size:13px;text-align:center;padding:8px 12px}
-header{position:sticky;top:0;z-index:20;background:#0e1013ee;backdrop-filter:blur(6px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:12px 5vw}
-.logo{font-weight:900;letter-spacing:.5px;font-size:18px}.logo span{color:var(--y)}
-.btn{display:inline-block;background:var(--y);color:#111;text-decoration:none;border:0;padding:11px 18px;border-radius:10px;font-weight:800;font-size:15px;cursor:pointer}
-.btn.dark{background:transparent;color:var(--txt);border:2px solid var(--line)}
-.hero{padding:56px 5vw 44px;background:repeating-linear-gradient(-45deg,#14171b 0 22px,#111317 22px 44px)}
-.hero h1{font-size:clamp(36px,8vw,64px);line-height:1;font-weight:900;text-transform:uppercase;max-width:760px}
-.hero h1 em{font-style:normal;color:var(--y)}
-.hero p{color:var(--mute);font-size:18px;margin:16px 0 24px;max-width:520px}
-.badge{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);padding:7px 12px;border-radius:999px;margin-bottom:18px;font-weight:700;font-size:14px}
-section{padding:56px 5vw}
-h2{font-size:clamp(26px,5vw,36px);font-weight:900;text-transform:uppercase;margin-bottom:8px}
-.lead{color:var(--mute);max-width:600px;margin-bottom:24px}
-/* dashboard */
-.dash{max-width:860px;background:radial-gradient(ellipse at 50% 0,#1e232b,#0a0c0f);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:inset 0 0 60px #000}
-.lights{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:12px}
-.light{background:#0b0d10;border:1px solid var(--line);border-radius:14px;padding:14px 8px;text-align:center;cursor:pointer;color:#444b55;transition:.2s;font:inherit}
-.light svg{width:44px;height:44px;display:block;margin:0 auto 6px}
-.light small{display:block;font-size:12px;color:var(--mute)}
-.light.on{color:var(--c);box-shadow:0 0 22px var(--c),inset 0 0 10px #0008;border-color:var(--c)}
-.read{margin-top:18px;background:var(--panel);border-radius:14px;padding:20px;min-height:120px}
-.read h3{font-size:20px;margin-bottom:6px}
-.sev{display:inline-block;font-size:12px;font-weight:800;padding:3px 9px;border-radius:6px;margin-bottom:10px}
-.read p{color:var(--mute);margin-bottom:12px}
-.disc{font-size:12px;color:#6c7480;margin-top:10px}
-/* symptoms */
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{background:var(--panel);border:1px solid var(--line);color:var(--txt);padding:10px 14px;border-radius:999px;cursor:pointer;font:inherit;font-weight:600}
-.chip.on{background:var(--y);color:#111;border-color:var(--y)}
-/* compare */
-.cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:860px}
-.col{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
-.col h3{margin-bottom:12px}
-.step{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px dashed var(--line);opacity:0;transform:translateY(8px);transition:.35s}
-.step.show{opacity:1;transform:none}
-.col.shop .step b{color:var(--red)}.col.ace .step b{color:var(--y)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
-.card h3{color:var(--y);margin-bottom:4px}
-footer{border-top:1px solid var(--line);color:var(--mute);padding:26px 5vw;font-size:14px}
-.float{position:fixed;right:14px;bottom:14px;z-index:30;box-shadow:0 6px 20px #000}
-@media(min-width:820px){.float{display:none}}
-@media(max-width:520px){.cmp{grid-template-columns:1fr}}
-:root{--acc:var(--y)}
-.tw{animation:tw 2.4s ease-in-out infinite}@keyframes tw{50%{opacity:.2}}
-.road{animation:road .6s linear infinite}@keyframes road{to{stroke-dashoffset:50}}
-.haz{animation:haz 1s steps(1) infinite}@keyframes haz{50%{opacity:.15}}
-.van{animation:arrive 2.2s cubic-bezier(.2,.8,.2,1) both}@keyframes arrive{from{transform:translateX(-260px)}to{transform:none}}
-.bounce{animation:bounce .5s ease-in-out infinite alternate}@keyframes bounce{to{transform:translateY(-2px)}}
-.wheel{transform-box:fill-box;transform-origin:center;animation:spin .5s linear infinite}
-.heroart svg{box-shadow:0 24px 60px #000a,0 0 0 1px #2a2f37}
-.stat{background:#181b20;border:1px solid #2a2f37}
-.stp{border:1px solid #2a2f37}.stp:before{color:#111}
-.float{opacity:0;transform:translateY(20px);pointer-events:none;transition:.3s}.float.show{opacity:1;transform:none;pointer-events:auto}
-/* ===== life layer ===== */
 html{scroll-behavior:smooth}
-.progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--acc);z-index:50}
-.nav{display:none;gap:26px}
-.nav a{color:inherit;text-decoration:none;font-weight:600;font-size:15px;opacity:.8;position:relative}
-.nav a:after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--acc);transition:width .25s}
-.nav a:hover{opacity:1}.nav a:hover:after{width:100%}
-.btn{transition:transform .18s,box-shadow .18s,filter .18s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0003;filter:brightness(1.05)}
-.card,.prob,.light,.opt,.chip,.col{transition:transform .25s,box-shadow .25s,border-color .2s,background .2s}
-.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px #0002}
-.hero2{display:grid;grid-template-columns:1fr;gap:34px;align-items:center}
-.heroart{position:relative;max-width:560px;width:100%;justify-self:center}
-.heroart svg{width:100%;height:auto;display:block;border-radius:22px;box-shadow:0 24px 60px #0004}
-.chipf{position:absolute;background:#fff;color:#1d1d1f;font-weight:700;font-size:14px;padding:9px 14px;border-radius:12px;box-shadow:0 10px 24px #0003;animation:bob 4s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-8px)}}
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;padding:28px 5vw}
-.stat{text-align:center;padding:18px 10px;border-radius:14px}
-.stat b{display:block;font-size:clamp(30px,5vw,44px);line-height:1;color:var(--acc)}
-.stat span{font-size:14px;opacity:.75}
-.steps{display:grid;grid-template-columns:1fr;gap:16px;counter-reset:s}
-.stp{position:relative;padding:22px 20px 20px 70px;border-radius:14px}
-.stp:before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:20px;width:36px;height:36px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-weight:800}
-.stp h3{margin-bottom:4px}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
-.spin{animation:spin 24s linear infinite;transform-box:fill-box;transform-origin:center}
-@keyframes spin{to{transform:rotate(360deg)}}
-@media(min-width:700px){.stats{grid-template-columns:repeat(4,1fr)}.steps{grid-template-columns:repeat(4,1fr)}.stp{padding:70px 20px 22px}.stp:before{top:20px}}
-@media(min-width:960px){
- .nav{display:flex}
- .hero2{grid-template-columns:1.05fr 1fr}
- header,section,.hero,.stats,footer{padding-left:max(5vw,calc((100vw - 1180px)/2));padding-right:max(5vw,calc((100vw - 1180px)/2))}
- .hero{padding-top:80px;padding-bottom:80px}
-}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+body{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;font-size:19px;line-height:1.6;color:var(--text);background:#fff}
+a{color:var(--green)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.demo{background:#fff7d6;color:#5c4400;font-size:14px;text-align:center;padding:8px 12px}
+.topbar{background:var(--green-dark);color:#fff;font-size:17px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.topbar a{color:#fff;font-weight:700;text-decoration:none}
+header{border-bottom:1px solid var(--line);background:#fff}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px;gap:16px}
+.brand{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:700;color:var(--green-dark);line-height:1.2}
+.brand small{display:block;font-family:inherit;font-size:15px;font-weight:400;color:var(--muted)}
+nav a{margin-left:22px;text-decoration:none;color:var(--text);font-size:17px}
+nav a:hover{text-decoration:underline}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:700;font-size:19px;padding:15px 26px;border-radius:6px;border:2px solid var(--green);cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--green-dark)}
+.btn.outline{background:#fff;color:var(--green)}
+.hero{background:var(--tan);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1fr;gap:32px;padding-top:48px;padding-bottom:48px;align-items:center}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--green-dark);line-height:1.2}
+h1{font-size:clamp(34px,5vw,48px)}
+h2{font-size:clamp(28px,4vw,36px);margin-bottom:12px}
+h3{font-size:23px;margin-bottom:6px}
+.hero p{font-size:21px;color:var(--muted);margin:16px 0 26px;max-width:560px}
+.stars{color:#b7791f;font-size:22px;letter-spacing:2px}
+.rating{font-size:18px;color:var(--muted);margin-bottom:14px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.photo{background:#e7e3d8;border:1px solid var(--line);border-radius:8px;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;text-align:center;color:#6b6457;font-size:16px;padding:20px;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+.lead{color:var(--muted);max-width:680px;margin-bottom:28px}
+.services{display:grid;grid-template-columns:1fr;gap:22px}
+.service{border-top:4px solid var(--green);padding-top:14px}
+.service p{color:var(--muted)}
+.ba{position:relative;max-width:900px;aspect-ratio:4/3;border-radius:8px;overflow:hidden;border:1px solid var(--line);background:#e7e3d8;user-select:none;touch-action:none}
+.ba .layer{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-size:17px;color:#6b6457;padding:30px}
+.ba .layer img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .before{background:#d9d2c2;clip-path:inset(0 50% 0 0)}
+.ba .label{position:absolute;top:12px;background:#fff;color:var(--text);font-size:15px;font-weight:700;padding:4px 10px;border-radius:4px;z-index:2}
+.ba .bar{position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:#fff;z-index:2;pointer-events:none;box-shadow:0 0 0 1px #0002}
+.ba .knob{position:absolute;top:50%;left:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:#fff;border:2px solid var(--green);z-index:3;pointer-events:none;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--green);font-size:15px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:4}
+.hint{font-size:16px;color:var(--muted);margin-top:10px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.reviews{display:grid;grid-template-columns:1fr;gap:20px}
+blockquote{background:var(--tan);border-left:4px solid var(--green);padding:18px 20px;font-size:19px}
+blockquote footer{font-size:15px;color:var(--muted);margin-top:8px}
+ol.steps{padding-left:26px}
+ol.steps li{margin-bottom:12px;padding-left:6px}
+ol.steps b{color:var(--green-dark)}
+form{display:grid;gap:14px;max-width:620px}
+label{font-weight:700;font-size:18px}
+input[type=text],input[type=tel],textarea{width:100%;padding:14px;font-size:19px;border:2px solid #b9b3a5;border-radius:6px;font-family:inherit;margin-top:4px}
+fieldset{border:2px solid #b9b3a5;border-radius:6px;padding:12px 16px}
+legend{font-weight:700;font-size:18px;padding:0 6px}
+.check{display:flex;align-items:center;gap:10px;padding:6px 0;font-size:18px}
+.check input{width:24px;height:24px}
+.info{display:grid;grid-template-columns:1fr;gap:18px;margin-top:30px}
+.info div{background:var(--tan);padding:18px;border-radius:6px}
+.site-footer{background:var(--green-dark);color:#e8ede9;padding:28px 0;font-size:16px}
+.callbar{position:fixed;left:0;right:0;bottom:0;background:var(--green);padding:10px;text-align:center;z-index:20;box-shadow:0 -2px 8px #0003}
+.callbar a{color:#fff;font-weight:700;font-size:20px;text-decoration:none;display:block}
+@media(min-width:800px){.hero .wrap{grid-template-columns:1.1fr 1fr}.services{grid-template-columns:1fr 1fr}.reviews{grid-template-columns:1fr 1fr 1fr}.info{grid-template-columns:1fr 1fr 1fr}.gallery{grid-template-columns:1fr 1fr 1fr}.callbar{display:none}}
+@media(max-width:799px){nav{display:none}body{padding-bottom:60px}}
 </style></head><body>
-<div class="demo">Concept preview prepared for Ace Mobile Mechanic by an independent San Antonio web designer. Not the business's official website.</div>
-<header><div class="logo">ACE <span>MOBILE</span> MECHANIC</div><nav class="nav"><a href="#dash">Warning lights</a><a href="#symptoms">Symptoms</a><a href="#how">How it works</a><a href="#jobs">Services</a></nav><a class="btn" href="tel:+12039855275">Call Aaron</a></header>
-
-<div class="hero hero2"><div>
- <div class="badge">⭐ 5.0 · 201 Google reviews</div>
- <h1>Broke down?<br><em>I come to you.</em></h1>
- <p>Mobile auto repair anywhere in San Antonio. You don't need a tow, and you don't have to sit in a waiting room. Aaron fixes it in your driveway or parking lot.</p>
- <a class="btn" href="#dash">What's that light on my dash?</a> <a class="btn dark" href="sms:+12039855275">Text Aaron</a>
-</div><div class="heroart"><svg viewBox="0 0 500 400">
-<defs><linearGradient id="ns" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1026"/><stop offset="1" stop-color="#27304d"/></linearGradient></defs>
-<rect width="500" height="400" fill="url(#ns)"/>
-<g fill="#fff"><circle class="tw" cx="40" cy="40" r="1.6"/><circle class="tw" style="animation-delay:-1s" cx="120" cy="70" r="1.3"/><circle class="tw" style="animation-delay:-2s" cx="210" cy="30" r="1.8"/><circle class="tw" cx="300" cy="80" r="1.2"/><circle class="tw" style="animation-delay:-1.5s" cx="460" cy="50" r="1.6"/><circle class="tw" style="animation-delay:-.5s" cx="380" cy="110" r="1.2"/></g>
-<circle cx="420" cy="70" r="26" fill="#f4f1d0"/><circle cx="432" cy="62" r="24" fill="#0f1530"/>
-<g fill="#151a2c"><rect x="0" y="170" width="50" height="110"/><rect x="55" y="140" width="40" height="140"/><rect x="100" y="190" width="70" height="90"/><rect x="175" y="120" width="34" height="160"/><path d="M215 280V150l25-25 25 25v130z"/><rect x="270" y="175" width="60" height="105"/><rect x="335" y="150" width="45" height="130"/><rect x="385" y="195" width="115" height="85"/></g>
-<g fill="#f5b30155"><rect x="64" y="160" width="6" height="8"/><rect x="80" y="190" width="6" height="8"/><rect x="183" y="140" width="6" height="8"/><rect x="345" y="170" width="6" height="8"/><rect x="290" y="200" width="6" height="8"/><rect x="230" y="170" width="6" height="8"/></g>
-<rect y="280" width="500" height="120" fill="#1b1e24"/>
-<line class="road" x1="0" y1="345" x2="500" y2="345" stroke="#f5b301" stroke-width="5" stroke-dasharray="28 22"/>
-<g transform="translate(330 268)"><path d="M0 40 q0 -22 22 -24 l20 -18 h60 l24 20 q22 2 22 22 v14 h-148z" fill="#6c7a8c"/><path d="M48 2 l-16 16 h34 v-16zM72 2 v16 h36 l-18 -16z" fill="#a8c4dc"/><circle cx="32" cy="56" r="14" fill="#0e1013"/><circle cx="118" cy="56" r="14" fill="#0e1013"/><circle class="haz" cx="6" cy="34" r="5" fill="#ffb020"/><circle class="haz" cx="144" cy="34" r="5" fill="#ffb020"/></g>
-<g class="van"><g class="bounce"><path d="M10 330 v-58 q0 -10 10 -10 h96 q10 0 16 8 l26 26 q8 4 8 14 v20 z" fill="#f5b301"/><path d="M120 272 h8 l24 24 h-32z" fill="#bcd6ea"/><rect x="22" y="274" width="84" height="26" rx="4" fill="#111"/><text x="64" y="292" text-anchor="middle" font-family="Arial" font-weight="900" font-size="15" fill="#f5b301">ACE</text><text x="64" y="313" text-anchor="middle" font-family="Arial" font-weight="700" font-size="10" fill="#111">MOBILE MECHANIC</text><path d="M166 300 l70 -16 v34 z" fill="#fff3" class="beam"/></g>
-<g class="wheel"><circle cx="45" cy="332" r="15" fill="#0e1013"/><path d="M45 320 v24 M33 332 h24" stroke="#666" stroke-width="3"/></g><g class="wheel"><circle cx="135" cy="332" r="15" fill="#0e1013"/><path d="M135 320 v24 M123 332 h24" stroke="#666" stroke-width="3"/></g></g>
-</svg><div class="chipf" style="left:-10px;top:26px">🔧 On the way to you</div><div class="chipf" style="right:-8px;bottom:22px;animation-delay:-2s">⭐ 5.0 · 201 reviews</div></div></div>
-
-<div class="stats" style="background:#0e1013"><div class="stat"><b data-count="5.0" data-dec="1">5.0</b><span>Google rating</span></div><div class="stat"><b data-count="201">201</b><span>Google reviews</span></div><div class="stat"><b data-count="7">7</b><span>days a week</span></div><div class="stat"><b >11:30</b><span>PM closing time</span></div></div>
-<section id="dash">
- <h2>Tap the light you're seeing</h2>
- <p class="lead">Learn what your dashboard is telling you, then send Aaron a text that already describes the problem.</p>
- <div class="dash">
-  <div class="lights" id="lights">
-   <button class="light" data-k="cel" style="--c:var(--amb)"><svg viewBox="0 0 48 48" fill="currentColor"><path d="M10 18h6l3-4h12l2 4h5v6h3v-4h3v12h-3v-4h-3v8h-6l-3 3H17l-3-5h-4v-4H7v5H4V20h3v4h3z"/></svg><small>Check engine</small></button>
-   <button class="light" data-k="bat" style="--c:var(--red)"><svg viewBox="0 0 48 48" fill="currentColor"><path d="M8 14h8v-3h6v3h4v-3h6v3h8v24H8zm5 10v3h8v-3zm15 0v3h3v3h3v-3h3v-3h-3v-3h-3v3z"/></svg><small>Battery</small></button>
-   <button class="light" data-k="temp" style="--c:var(--red)"><svg viewBox="0 0 48 48" fill="currentColor"><path d="M22 6h4v22a6 6 0 1 1-4 0zm6 4h8v3h-8zm0 6h6v3h-6zm0 6h8v3h-8zM6 38c4-3 7 3 11 0s7 3 11 0 7 3 11 0v4c-4 3-7-3-11 0s-7-3-11 0-7-3-11 0z"/></svg><small>Engine temp</small></button>
-   <button class="light" data-k="oil" style="--c:var(--red)"><svg viewBox="0 0 48 48" fill="currentColor"><path d="M4 22l6-2 4 4h18l12-6-14 16H12l-4-6H4zm40-2l2 6a2 2 0 1 1-4 0z"/></svg><small>Oil pressure</small></button>
-   <button class="light" data-k="tire" style="--c:var(--amb)"><svg viewBox="0 0 48 48" fill="currentColor"><path d="M10 12c-6 10-6 18 0 26l3-2c-5-7-5-14 0-22zm28 0-3 2c5 8 5 15 0 22l3 2c6-8 6-16 0-26zM16 38h16l2-4c3-6 3-14 0-20H14c-3 6-3 14 0 20zm7-20h2v10h-2zm0 12h2v3h-2z"/></svg><small>Tire pressure</small></button>
-   <button class="light" data-k="brake" style="--c:var(--red)"><svg viewBox="0 0 48 48" fill="currentColor"><path d="M24 10a14 14 0 1 1 0 28 14 14 0 0 1 0-28zm0 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-2 3h4v10h-4zm0 12h4v3h-4zM6 14l3 1c-3 6-3 12 0 18l-3 1c-3-7-3-13 0-20zm36 0c3 7 3 13 0 20l-3-1c3-6 3-12 0-18z"/></svg><small>Brakes</small></button>
-  </div>
-  <div class="read" id="read"><h3>Nothing selected</h3><p>Tap any light above to see what it usually means.</p></div>
-  <p class="disc">This is general information only. A real diagnosis needs a mechanic. If a red light is on, pull over somewhere safe.</p>
- </div>
-</section>
-
-<section id="symptoms">
- <h2>Or describe what it's doing</h2>
- <p class="lead">Pick everything that applies. When you're done, one tap sends Aaron the list.</p>
- <div class="chips" id="chips">
-  <button class="chip">Won't start</button><button class="chip">Clicking when I turn the key</button><button class="chip">Overheating</button><button class="chip">Squealing noise</button><button class="chip">Grinding when braking</button><button class="chip">Flat or low tire</button><button class="chip">Leaking fluid</button><button class="chip">A/C blowing warm</button>
- </div><br>
- <a class="btn" id="smsBtn" href="sms:+12039855275">Text Aaron about my car</a>
-</section>
-
-<section id="how" style="background:#0a0c0f">
- <h2>The shop vs. your driveway</h2>
- <p class="lead">Compare what each option costs you in time and hassle.</p>
- <div class="cmp" id="cmp">
-  <div class="col shop"><h3>🏭 The shop</h3>
-   <div class="step"><b>✕</b> Arrange a tow or a ride</div><div class="step"><b>✕</b> Take time off work</div><div class="step"><b>✕</b> Wait in line for a bay</div><div class="step"><b>✕</b> Leave your car overnight</div><div class="step"><b>✕</b> Find a ride back to pick it up</div></div>
-  <div class="col ace"><h3>🔧 Ace Mobile</h3>
-   <div class="step"><b>✓</b> Call or text Aaron</div><div class="step"><b>✓</b> He shows up at your home or work</div><div class="step"><b>✓</b> Aaron explains the problem before he starts</div><div class="step"><b>✓</b> He fixes it right there</div><div class="step"><b>✓</b> You go on with your day</div></div>
- </div>
-</section>
-
-<section id="jobs">
- <h2>Common jobs</h2><br>
- <div class="grid">
-  <div class="card"><h3>Starters &amp; batteries</h3>Diagnosed and replaced wherever your car is parked.</div>
-  <div class="card"><h3>Cooling system</h3>Water pumps, thermostats and overheating problems.</div>
-  <div class="card"><h3>Tires</h3>Flat or low tires checked and fixed on-site.</div>
-  <div class="card"><h3>Hyundai &amp; Kia</h3>Reviewers often mention how well Aaron knows these makes.</div>
- </div><br>
- <div class="grid"><div class="card"><h3>Hours</h3>Mon–Sat 9 AM – 11:30 PM<br>Sun 8 AM – 11:30 PM</div><div class="card"><h3>Area</h3>San Antonio &amp; surrounding</div></div>
-</section>
-<footer>© Ace Mobile Mechanic · San Antonio, TX</footer>
-<a class="btn float" href="tel:+12039855275">📞 Call now</a>
+<div class="demo">Sample website prepared for Ace Mobile Mechanic by an independent San Antonio web designer. Not the company's official site.</div>
+<div class="topbar"><div class="wrap"><span>Mobile auto repair across San Antonio · Open 7 days</span><a href="tel:+12039855275">Call (203) 985-5275</a></div></div>
+<header><div class="wrap"><div class="brand">Ace Mobile Mechanic<small>Auto repair at your home or work</small></div>
+<nav><a href="#services">Services</a><a href="#work">Our work</a><a href="#reviews">Reviews</a><a href="#contact">Request a repair</a></nav></div></header>
+<div class="hero"><div class="wrap"><div>
+ <div class="stars" aria-hidden="true">★★★★★</div><div class="rating">Rated 5.0 out of 5 from 201 Google reviews</div>
+ <h1>Car trouble? The mechanic comes to you.</h1><p>Aaron repairs cars in your driveway, garage or work parking lot, so you don&#x27;t need a tow or a trip to the shop.</p>
+ <div class="actions"><a class="btn" href="tel:+12039855275">Call (203) 985-5275</a><a class="btn outline" href="#contact">Request a repair</a></div>
+</div><div class="photo" data-photo="hero">Photo of Aaron working on a car</div></div></div>
+<section id="services"><div class="wrap"><h2>What we do</h2><p class="lead">Common repairs done where your car is parked.</p><div class="services"><div class="service"><h3>Starters and batteries</h3><p>Car won&#x27;t start? The problem is found and fixed where it sits.</p></div><div class="service"><h3>Cooling system</h3><p>Water pumps, thermostats and overheating problems.</p></div><div class="service"><h3>Tires</h3><p>Flat or low tires checked and repaired on-site.</p></div><div class="service"><h3>Diagnosis</h3><p>A clear explanation of what&#x27;s wrong before any work begins.</p></div></div></div></section>
+<section id="work"><div class="wrap"><h2>Recent repairs</h2><p class="lead">Photos from real jobs around San Antonio.</p>
+ <div class="gallery"><div class="photo" data-photo="g1">Repair photo</div><div class="photo" data-photo="g2">Repair photo</div><div class="photo" data-photo="g3">Repair photo</div></div></div></section>
+<section id="reviews"><div class="wrap"><h2>What customers say</h2><p class="lead">From Ace Mobile Mechanic's Google reviews.</p><div class="reviews"><blockquote>"The service was fast and his prices were transparent."<footer>Google review</footer></blockquote><blockquote>"It was such a convenience having him come to my location"<footer>Google review</footer></blockquote><blockquote>"Ace Mobile Mechanic is reliable and competitively priced with a fast response time."<footer>Google review</footer></blockquote></div></div></section>
+<section><div class="wrap"><h2>How it works</h2><ol class="steps"><li><b>Call or text Aaron.</b> Tell him the car, the problem and where it&#x27;s parked.</li><li><b>He comes to you.</b> At home or at work, at a time that suits you.</li><li><b>It gets fixed on the spot.</b> He explains the problem and the price before starting.</li></ol></div></section>
+<section id="contact"><div class="wrap"><h2>Request a repair</h2>
+ <p class="lead">Fill this out and Aaron will get back to you. Prefer to talk? Call <a href="tel:+12039855275">(203) 985-5275</a>.</p>
+ <form id="qf"><label>Your name<input type="text" required></label><label>Phone number<input type="tel" required></label>
+  <fieldset><legend>What&#x27;s happening with your car?</legend><label class="check"><input type="checkbox"> Won&#x27;t start</label><label class="check"><input type="checkbox"> Overheating</label><label class="check"><input type="checkbox"> Flat or low tire</label><label class="check"><input type="checkbox"> Warning light is on</label><label class="check"><input type="checkbox"> Strange noise</label><label class="check"><input type="checkbox"> Something else</label></fieldset>
+  <label>Anything else we should know? (optional)<textarea rows="4"></textarea></label><button class="btn" type="submit">Send my request</button></form>
+ <div class="info"><div><h3>Phone</h3><a href="tel:+12039855275">(203) 985-5275</a></div><div><h3>Hours</h3>Mon–Sat 9 AM – 11:30 PM<br>Sun 8 AM – 11:30 PM</div><div><h3>Service area</h3>San Antonio and surrounding areas</div></div>
+</div></section>
+<footer class="site-footer"><div class="wrap">© Ace Mobile Mechanic · San Antonio, Texas</div></footer>
+<div class="callbar"><a href="tel:+12039855275">Call (203) 985-5275</a></div>
 <script>
-const info={
- cel:['Check engine light','amb','Something in the engine or emissions system has logged a fault. It can be as simple as a loose gas cap or as serious as a misfire. If it is flashing, have it looked at right away.','My check engine light is on'],
- bat:['Battery / charging','red','Your charging system may not be keeping the battery charged. Common causes are a weak battery, a bad alternator or a loose belt. The car could die soon.','My battery warning light is on'],
- temp:['Engine temperature','red','The engine is running hot. Pull over and let it cool down, because driving it hot can cause major damage. Common causes are low coolant, a bad thermostat or a failing water pump.','My car is overheating'],
- oil:['Oil pressure','red','Oil pressure is low. Stop driving as soon as it is safe and check your oil level. Running an engine without oil pressure can destroy it.','My oil pressure light is on'],
- tire:['Tire pressure (TPMS)','amb','One or more tires is low. Check for a nail or a slow leak. Cold weather can also trigger it.','My tire pressure light is on'],
- brake:['Brake warning','red','Brake fluid may be low, the parking brake may be on, or there may be a problem in the brake system. Brakes are not something to put off.','My brake warning light is on']};
-const sevTxt={red:['STOP SOON','#ff4d4d'],amb:['CHECK SOON','#ffb020']};
-document.querySelectorAll('.light').forEach(l=>l.onclick=()=>{
- document.querySelectorAll('.light').forEach(o=>o.classList.toggle('on',o===l));
- const [t,s,d,msg]=info[l.dataset.k];
- document.getElementById('read').innerHTML=`<span class="sev" style="background:${sevTxt[s][1]};color:#111">${sevTxt[s][0]}</span><h3>${t}</h3><p>${d}</p><a class="btn" href="sms:+12039855275?&body=${encodeURIComponent('Hi Aaron, '+msg+'. Can you come take a look?')}">Text Aaron about this</a>`});
-const chosen=new Set(),sms=document.getElementById('smsBtn');
-document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{c.classList.toggle('on');chosen.has(c.textContent)?chosen.delete(c.textContent):chosen.add(c.textContent);
- sms.href='sms:+12039855275?&body='+encodeURIComponent(chosen.size?'Hi Aaron, my car: '+[...chosen].join(', ').toLowerCase()+'. Can you come take a look?':'');
- sms.textContent=chosen.size?`Text Aaron (${chosen.size} issue${chosen.size>1?'s':''})`:'Text Aaron about my car'});
-const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){document.querySelectorAll('.step').forEach((s,i)=>setTimeout(()=>s.classList.add('show'),(i%5)*350+(i>4?150:0)));io.disconnect()}},{threshold:.4});
-io.observe(document.getElementById('cmp'));
-</script>
-<script>
-(()=>{const bar=document.createElement('div');bar.className='progress';document.body.appendChild(bar);
-addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
-addEventListener('scroll',()=>{const f=document.querySelector('.float');if(f)f.classList.toggle('show',scrollY>innerHeight*.7)},{passive:true});
-const sel='section h2,section .lead,.card,.prob,.ba,.dash,.chips,.col,.yardmap,.zones,.studio,.stat,.stp,form';
-const els=[...document.querySelectorAll(sel)];els.forEach(e=>e.classList.add('reveal'));
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const sib=[...e.target.parentElement.children].indexOf(e.target);e.target.style.transitionDelay=Math.min(sib,6)*70+'ms';e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-els.forEach(e=>io.observe(e));
-const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=parseFloat(el.dataset.count),dec=+el.dataset.dec||0,suf=el.dataset.suf||'';let t0=null;
- const step=t=>{t0=t0||t;const p=Math.min((t-t0)/1400,1),v=end*(1-Math.pow(1-p,3));el.textContent=v.toFixed(dec)+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step);co.unobserve(el)}),{threshold:.6});
-document.querySelectorAll('[data-count]').forEach(e=>co.observe(e));
-const art=document.querySelector('.heroart');if(art&&matchMedia('(pointer:fine)').matches){art.parentElement.addEventListener('mousemove',e=>{const r=art.getBoundingClientRect(),x=(e.clientX-r.left-r.width/2)/r.width,y=(e.clientY-r.top-r.height/2)/r.height;art.style.transform=`perspective(900px) rotateY(${x*6}deg) rotateX(${-y*6}deg)`});art.parentElement.addEventListener('mouseleave',()=>art.style.transform='')}
-})();
-</script>
-</body></html>
+// Real photos go here (file names in the same folder). Empty = labeled placeholder.
+var PHOTOS={hero:"",before:"",after:"",g1:"",g2:"",g3:""};
+document.querySelectorAll('[data-photo]').forEach(function(el){var src=PHOTOS[el.getAttribute('data-photo')];if(src){el.textContent='';var i=new Image();i.src=src;i.alt='Ace Mobile Mechanic photo';el.appendChild(i)}});
+var r=document.getElementById('baRange');if(r){var b=document.getElementById('before'),bar=document.getElementById('bar'),k=document.getElementById('knob');
+function upd(){b.style.clipPath='inset(0 '+(100-r.value)+'% 0 0)';bar.style.left=k.style.left=r.value+'%'}r.addEventListener('input',upd);upd()}
+document.getElementById('qf').onsubmit=function(e){e.preventDefault();this.innerHTML='<p><b>This is a sample.</b> On the real site, your request would be sent straight to Aaron.</p>'};
+</script></body></html>

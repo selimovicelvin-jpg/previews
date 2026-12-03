@@ -1,258 +1,105 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>Lawn D.R Landscaping &amp; Irrigation | San Antonio — concept preview</title>
-<style>
-:root{--g:#1f4d2b;--g2:#2f6b3c;--cream:#f4f1e6;--clay:#c9822b;--ink:#1c2a1f}
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Lawn D.R Landscaping &amp; Irrigation | San Antonio, TX</title><style>
+:root{--green:#24502f;--green-dark:#173a21;--tan:#f6f3ec;--line:#ddd8cc;--text:#1f2420;--muted:#4d554f}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif}
-.demo{background:#fff7d6;color:#5c4400;font-size:13px;text-align:center;padding:8px 12px}
-header{position:sticky;top:0;z-index:20;background:var(--g);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:12px 5vw}
-header b{font-family:Georgia,serif;font-size:19px}
-.btn{display:inline-block;background:var(--clay);color:#fff;text-decoration:none;border:0;padding:11px 18px;border-radius:999px;font-weight:700;font-size:15px;cursor:pointer}
-.btn.ghost{background:transparent;border:2px solid #fff}
-.hero{background:radial-gradient(circle at 80% 20%,#3d8a4f,var(--g) 60%);color:#fff;padding:56px 5vw 40px}
-.hero h1{font-size:clamp(34px,7vw,58px);line-height:1.05;max-width:720px}
-.hero p{font-size:18px;opacity:.9;margin:16px 0 24px;max-width:560px}
-.pill{display:inline-block;background:#ffffff1f;padding:7px 13px;border-radius:8px;font-weight:600;margin-bottom:18px}
-section{padding:56px 5vw}
-h2{font-size:clamp(28px,5vw,38px);color:var(--g);margin-bottom:10px}
-.lead{max-width:620px;margin-bottom:26px;opacity:.8}
-/* before/after */
-.ba{position:relative;max-width:900px;aspect-ratio:16/9;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px #0003;user-select:none;touch-action:none}
-.ba svg{position:absolute;inset:0;width:100%;height:100%}
-#before{clip-path:inset(0 50% 0 0)}
-.bar{position:absolute;top:0;bottom:0;left:50%;width:4px;background:#fff;transform:translateX(-2px);pointer-events:none}
-.knob{position:absolute;top:50%;left:50%;width:46px;height:46px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);display:grid;place-items:center;font-weight:800;color:var(--g);box-shadow:0 4px 12px #0004;pointer-events:none}
-.tag{position:absolute;top:14px;padding:5px 11px;border-radius:6px;font-size:13px;font-weight:700;background:#000a;color:#fff}
-.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}
-.note{font-size:13px;opacity:.65;margin-top:10px}
-/* problem picker */
-.probs{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;max-width:900px}
-.prob{background:#fff;border:2px solid transparent;border-radius:14px;padding:16px;cursor:pointer;text-align:left;font:inherit;transition:.15s}
-.prob .ic{font-size:28px}
-.prob b{display:block;margin-top:6px}
-.prob.on{border-color:var(--clay);background:#fff8ef}
-#fix{max-width:900px;margin-top:18px;background:var(--g);color:#fff;border-radius:14px;padding:20px;display:none}
-#fix li{margin:6px 0 0 18px}
-/* sprinkler */
-.zones{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
-.zone{background:#fff;border:2px solid var(--g2);color:var(--g);padding:8px 14px;border-radius:999px;font-weight:700;cursor:pointer}
-.zone.on{background:var(--g2);color:#fff}
-.yardmap{max-width:900px;border-radius:18px;overflow:hidden;background:#6fae5a}
-.spray{opacity:0;transition:opacity .3s}
-.spray.on{opacity:1;animation:pulse 1.2s infinite}
-@keyframes pulse{50%{transform:scale(1.08)}}
-.spray{transform-box:fill-box;transform-origin:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.card{background:#fff;border-radius:14px;padding:20px}
-.card h3{color:var(--g);margin-bottom:6px}
-form{display:grid;gap:10px;max-width:560px}
-input,textarea{padding:13px;border:1px solid #c9c4b3;border-radius:10px;font:inherit;background:#fff}
-footer{background:var(--g);color:#fffc;padding:26px 5vw;font-size:14px}
-.float{position:fixed;right:14px;bottom:14px;z-index:30;box-shadow:0 6px 18px #0005}
-@media(min-width:820px){.float{display:none}}
-:root{--acc:var(--clay)}
-section[style*="#fff"] .card,section[style*="#fff"] .prob{background:var(--cream)}
-.blade{transform-box:fill-box;transform-origin:bottom center;animation:sway 3s ease-in-out infinite}
-@keyframes sway{50%{transform:rotate(7deg)}}
-.water{animation:flow 1s linear infinite}@keyframes flow{to{stroke-dashoffset:-32}}
-.cloud{animation:drift 22s linear infinite}@keyframes drift{from{transform:translateX(-160px)}to{transform:translateX(560px)}}
-.fly{animation:fly 14s ease-in-out infinite}@keyframes fly{0%{transform:translate(40px,180px)}25%{transform:translate(200px,120px) rotate(10deg)}50%{transform:translate(330px,200px)}75%{transform:translate(180px,240px) rotate(-10deg)}100%{transform:translate(40px,180px)}}
-.hero{background:radial-gradient(circle at 85% 10%,#3d8a4f,var(--g) 55%)}
-.float{opacity:0;transform:translateY(20px);pointer-events:none;transition:.3s}.float.show{opacity:1;transform:none;pointer-events:auto}
-/* ===== life layer ===== */
 html{scroll-behavior:smooth}
-.progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--acc);z-index:50}
-.nav{display:none;gap:26px}
-.nav a{color:inherit;text-decoration:none;font-weight:600;font-size:15px;opacity:.8;position:relative}
-.nav a:after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--acc);transition:width .25s}
-.nav a:hover{opacity:1}.nav a:hover:after{width:100%}
-.btn{transition:transform .18s,box-shadow .18s,filter .18s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0003;filter:brightness(1.05)}
-.card,.prob,.light,.opt,.chip,.col{transition:transform .25s,box-shadow .25s,border-color .2s,background .2s}
-.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px #0002}
-.hero2{display:grid;grid-template-columns:1fr;gap:34px;align-items:center}
-.heroart{position:relative;max-width:560px;width:100%;justify-self:center}
-.heroart svg{width:100%;height:auto;display:block;border-radius:22px;box-shadow:0 24px 60px #0004}
-.chipf{position:absolute;background:#fff;color:#1d1d1f;font-weight:700;font-size:14px;padding:9px 14px;border-radius:12px;box-shadow:0 10px 24px #0003;animation:bob 4s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-8px)}}
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;padding:28px 5vw}
-.stat{text-align:center;padding:18px 10px;border-radius:14px}
-.stat b{display:block;font-size:clamp(30px,5vw,44px);line-height:1;color:var(--acc)}
-.stat span{font-size:14px;opacity:.75}
-.steps{display:grid;grid-template-columns:1fr;gap:16px;counter-reset:s}
-.stp{position:relative;padding:22px 20px 20px 70px;border-radius:14px}
-.stp:before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:20px;width:36px;height:36px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-weight:800}
-.stp h3{margin-bottom:4px}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
-.spin{animation:spin 24s linear infinite;transform-box:fill-box;transform-origin:center}
-@keyframes spin{to{transform:rotate(360deg)}}
-@media(min-width:700px){.stats{grid-template-columns:repeat(4,1fr)}.steps{grid-template-columns:repeat(4,1fr)}.stp{padding:70px 20px 22px}.stp:before{top:20px}}
-@media(min-width:960px){
- .nav{display:flex}
- .hero2{grid-template-columns:1.05fr 1fr}
- header,section,.hero,.stats,footer{padding-left:max(5vw,calc((100vw - 1180px)/2));padding-right:max(5vw,calc((100vw - 1180px)/2))}
- .hero{padding-top:80px;padding-bottom:80px}
-}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+body{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;font-size:19px;line-height:1.6;color:var(--text);background:#fff}
+a{color:var(--green)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.demo{background:#fff7d6;color:#5c4400;font-size:14px;text-align:center;padding:8px 12px}
+.topbar{background:var(--green-dark);color:#fff;font-size:17px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.topbar a{color:#fff;font-weight:700;text-decoration:none}
+header{border-bottom:1px solid var(--line);background:#fff}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px;gap:16px}
+.brand{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:700;color:var(--green-dark);line-height:1.2}
+.brand small{display:block;font-family:inherit;font-size:15px;font-weight:400;color:var(--muted)}
+nav a{margin-left:22px;text-decoration:none;color:var(--text);font-size:17px}
+nav a:hover{text-decoration:underline}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:700;font-size:19px;padding:15px 26px;border-radius:6px;border:2px solid var(--green);cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--green-dark)}
+.btn.outline{background:#fff;color:var(--green)}
+.hero{background:var(--tan);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1fr;gap:32px;padding-top:48px;padding-bottom:48px;align-items:center}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--green-dark);line-height:1.2}
+h1{font-size:clamp(34px,5vw,48px)}
+h2{font-size:clamp(28px,4vw,36px);margin-bottom:12px}
+h3{font-size:23px;margin-bottom:6px}
+.hero p{font-size:21px;color:var(--muted);margin:16px 0 26px;max-width:560px}
+.stars{color:#b7791f;font-size:22px;letter-spacing:2px}
+.rating{font-size:18px;color:var(--muted);margin-bottom:14px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.photo{background:#e7e3d8;border:1px solid var(--line);border-radius:8px;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;text-align:center;color:#6b6457;font-size:16px;padding:20px;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+.lead{color:var(--muted);max-width:680px;margin-bottom:28px}
+.services{display:grid;grid-template-columns:1fr;gap:22px}
+.service{border-top:4px solid var(--green);padding-top:14px}
+.service p{color:var(--muted)}
+.ba{position:relative;max-width:900px;aspect-ratio:4/3;border-radius:8px;overflow:hidden;border:1px solid var(--line);background:#e7e3d8;user-select:none;touch-action:none}
+.ba .layer{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-size:17px;color:#6b6457;padding:30px}
+.ba .layer img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .before{background:#d9d2c2;clip-path:inset(0 50% 0 0)}
+.ba .label{position:absolute;top:12px;background:#fff;color:var(--text);font-size:15px;font-weight:700;padding:4px 10px;border-radius:4px;z-index:2}
+.ba .bar{position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:#fff;z-index:2;pointer-events:none;box-shadow:0 0 0 1px #0002}
+.ba .knob{position:absolute;top:50%;left:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:#fff;border:2px solid var(--green);z-index:3;pointer-events:none;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--green);font-size:15px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:4}
+.hint{font-size:16px;color:var(--muted);margin-top:10px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.reviews{display:grid;grid-template-columns:1fr;gap:20px}
+blockquote{background:var(--tan);border-left:4px solid var(--green);padding:18px 20px;font-size:19px}
+blockquote footer{font-size:15px;color:var(--muted);margin-top:8px}
+ol.steps{padding-left:26px}
+ol.steps li{margin-bottom:12px;padding-left:6px}
+ol.steps b{color:var(--green-dark)}
+form{display:grid;gap:14px;max-width:620px}
+label{font-weight:700;font-size:18px}
+input[type=text],input[type=tel],textarea{width:100%;padding:14px;font-size:19px;border:2px solid #b9b3a5;border-radius:6px;font-family:inherit;margin-top:4px}
+fieldset{border:2px solid #b9b3a5;border-radius:6px;padding:12px 16px}
+legend{font-weight:700;font-size:18px;padding:0 6px}
+.check{display:flex;align-items:center;gap:10px;padding:6px 0;font-size:18px}
+.check input{width:24px;height:24px}
+.info{display:grid;grid-template-columns:1fr;gap:18px;margin-top:30px}
+.info div{background:var(--tan);padding:18px;border-radius:6px}
+.site-footer{background:var(--green-dark);color:#e8ede9;padding:28px 0;font-size:16px}
+.callbar{position:fixed;left:0;right:0;bottom:0;background:var(--green);padding:10px;text-align:center;z-index:20;box-shadow:0 -2px 8px #0003}
+.callbar a{color:#fff;font-weight:700;font-size:20px;text-decoration:none;display:block}
+@media(min-width:800px){.hero .wrap{grid-template-columns:1.1fr 1fr}.services{grid-template-columns:1fr 1fr}.reviews{grid-template-columns:1fr 1fr 1fr}.info{grid-template-columns:1fr 1fr 1fr}.gallery{grid-template-columns:1fr 1fr 1fr}.callbar{display:none}}
+@media(max-width:799px){nav{display:none}body{padding-bottom:60px}}
 </style></head><body>
-<div class="demo">Concept preview prepared for Lawn D.R Landscaping &amp; Irrigation by an independent San Antonio web designer. Not the business's official website.</div>
-<header><b>Lawn D.R</b><nav class="nav"><a href="#slider">Before &amp; after</a><a href="#problems">Your yard</a><a href="#zones">Irrigation</a><a href="#quote">Estimate</a></nav><a class="btn" href="tel:+12109942934">(210) 994-2934</a></header>
-
-<div class="hero hero2"><div>
- <div class="pill">★★★★★ 4.9 · 122 Google reviews</div>
- <h1>From overgrown to outstanding.</h1>
- <p>Landscaping, irrigation and drainage for San Antonio yards. Dennis and his crew will come out and give you a free estimate.</p>
- <a class="btn" href="#quote">Get a free estimate</a> <a class="btn ghost" href="#slider">See the difference</a>
-</div><div class="heroart"><svg viewBox="0 0 500 400">
-<defs><linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc4f2"/><stop offset="1" stop-color="#e3f4ff"/></linearGradient></defs>
-<rect width="500" height="400" fill="url(#hs)"/>
-<g class="spin"><circle cx="410" cy="80" r="30" fill="#ffd64a"/><g stroke="#ffd64a" stroke-width="5" stroke-linecap="round"><path d="M410 30v-12M410 130v12M360 80h-12M460 80h12M375 45l-9-9M445 115l9 9M445 45l9-9M375 115l-9 9"/></g></g>
-<g class="cloud"><ellipse cx="110" cy="70" rx="46" ry="16" fill="#fff"/><ellipse cx="135" cy="60" rx="30" ry="16" fill="#fff"/></g>
-<path d="M0 260 Q120 200 250 245 T500 230 V400 H0z" fill="#6fb35a"/>
-<path d="M0 300 Q150 255 300 295 T500 285 V400 H0z" fill="#4f9a3f"/>
-<g><rect x="150" y="190" width="120" height="70" fill="#f3ead8"/><polygon points="140,192 210,150 280,192" fill="#7a4b33"/><rect x="198" y="222" width="24" height="38" fill="#5b3a29"/><rect x="162" y="208" width="26" height="20" fill="#9fd0ea"/><rect x="232" y="208" width="26" height="20" fill="#9fd0ea"/></g>
-<g fill="#2e7a33"><circle cx="135" cy="255" r="16"/><circle cx="290" cy="255" r="16"/></g><g fill="#ff6fa8"><circle cx="130" cy="250" r="4"/><circle cx="295" cy="249" r="4"/></g>
-<g><rect x="372" y="318" width="8" height="18" fill="#555"/><path class="water" d="M376 318 Q420 250 470 310" stroke="#5fb4ff" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="6 10"/><path class="water" style="animation-delay:-.4s" d="M376 318 Q330 250 285 315" stroke="#5fb4ff" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="6 10"/></g>
-<g class="fly"><path d="M0 0 q-10 -12 -14 2 q8 6 14 -2 q10 -12 14 2 q-8 6 -14 -2" fill="#ff9f1c"/></g>
-<path class="blade" style="animation-delay:-2.53s" d="M4 400 q6 -15 -4 -30" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-0.40s" d="M13 400 q-6 -20 -4 -41" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-2.87s" d="M22 400 q6 -26 4 -52" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-0.71s" d="M31 400 q6 -18 -10 -37" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-0.71s" d="M40 400 q6 -24 4 -48" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.87s" d="M49 400 q-6 -16 -4 -33" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-2.38s" d="M58 400 q-6 -22 10 -44" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-0.97s" d="M67 400 q6 -14 -10 -29" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-0.68s" d="M76 400 q6 -20 10 -40" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.39s" d="M85 400 q-6 -25 10 -51" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.71s" d="M94 400 q-6 -18 4 -36" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.36s" d="M103 400 q-6 -23 -10 -47" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.42s" d="M112 400 q-6 -16 -4 -32" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-0.78s" d="M121 400 q-6 -21 4 -43" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-0.32s" d="M130 400 q6 -14 10 -28" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-2.90s" d="M139 400 q6 -19 -4 -39" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.08s" d="M148 400 q6 -25 -10 -50" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.57s" d="M157 400 q-6 -17 -4 -35" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-0.54s" d="M166 400 q6 -23 -4 -46" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-2.03s" d="M175 400 q-6 -15 -4 -31" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-2.72s" d="M184 400 q-6 -21 4 -42" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-0.49s" d="M193 400 q6 -26 10 -53" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-2.87s" d="M202 400 q-6 -19 10 -38" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-2.77s" d="M211 400 q-6 -24 -4 -49" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-2.14s" d="M220 400 q-6 -17 10 -34" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.13s" d="M229 400 q6 -22 -10 -45" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-2.24s" d="M238 400 q6 -15 -10 -30" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.95s" d="M247 400 q6 -20 4 -41" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-0.34s" d="M256 400 q-6 -26 -10 -52" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.64s" d="M265 400 q6 -18 -10 -37" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.62s" d="M274 400 q-6 -24 -4 -48" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-0.04s" d="M283 400 q6 -16 4 -33" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-0.23s" d="M292 400 q6 -22 4 -44" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.71s" d="M301 400 q-6 -14 4 -29" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.59s" d="M310 400 q-6 -20 -10 -40" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.65s" d="M319 400 q6 -25 10 -51" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-0.99s" d="M328 400 q6 -18 -4 -36" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-2.05s" d="M337 400 q-6 -23 10 -47" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.92s" d="M346 400 q6 -16 10 -32" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-0.63s" d="M355 400 q6 -21 -10 -43" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.38s" d="M364 400 q-6 -14 -10 -28" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.14s" d="M373 400 q6 -19 10 -39" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.92s" d="M382 400 q-6 -25 4 -50" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-0.12s" d="M391 400 q6 -17 -10 -35" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.23s" d="M400 400 q-6 -23 4 -46" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-0.82s" d="M409 400 q-6 -15 4 -31" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-2.66s" d="M418 400 q-6 -21 -10 -42" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.06s" d="M427 400 q-6 -26 10 -53" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.64s" d="M436 400 q-6 -19 -4 -38" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-0.20s" d="M445 400 q-6 -24 4 -49" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.49s" d="M454 400 q-6 -17 -4 -34" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-0.73s" d="M463 400 q6 -22 -4 -45" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-2.94s" d="M472 400 q6 -15 -10 -30" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-1.85s" d="M481 400 q-6 -20 -10 -41" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-2.74s" d="M490 400 q6 -26 -10 -52" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/><path class="blade" style="animation-delay:-0.27s" d="M499 400 q6 -18 -4 -37" stroke="#3f9a3f" stroke-width="4" fill="none" stroke-linecap="round"/>
-</svg><div class="chipf" style="left:-10px;bottom:28px">🌱 Free estimates</div><div class="chipf" style="right:-8px;top:24px;animation-delay:-2s">💧 Irrigation · 🌿 Design</div></div></div>
-
-<div class="stats" style="background:#fff"><div class="stat"><b data-count="4.9" data-dec="1">4.9</b><span>Google rating</span></div><div class="stat"><b data-count="122">122</b><span>Google reviews</span></div><div class="stat"><b data-count="6">6</b><span>days a week</span></div><div class="stat"><b >Free</b><span>estimates</span></div></div>
-<section id="slider">
- <h2>Drag to transform the yard</h2>
- <p class="lead">Slide left and right to compare before and after.</p>
- <div class="ba" id="ba">
-  <!-- AFTER -->
-  <svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice">
-   <defs><linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ec9f0"/><stop offset="1" stop-color="#d8efff"/></linearGradient>
-   <pattern id="stripe" width="80" height="450" patternUnits="userSpaceOnUse"><rect width="40" height="450" fill="#4f9a3f"/><rect x="40" width="40" height="450" fill="#5aa848"/></pattern></defs>
-   <rect width="800" height="450" fill="url(#sky2)"/>
-   <circle cx="690" cy="70" r="38" fill="#ffe27a"/>
-   <rect x="220" y="90" width="360" height="150" fill="#efe6d4"/><polygon points="200,95 400,20 600,95" fill="#7a4b33"/>
-   <rect x="370" y="160" width="60" height="80" fill="#5b3a29"/><rect x="250" y="130" width="70" height="50" fill="#9fd0ea" stroke="#fff" stroke-width="5"/><rect x="480" y="130" width="70" height="50" fill="#9fd0ea" stroke="#fff" stroke-width="5"/>
-   <rect y="235" width="800" height="215" fill="url(#stripe)"/>
-   <rect x="0" y="232" width="800" height="22" fill="#8b5a3c"/>
-   <g fill="#2e7a33"><circle cx="40" cy="232" r="26"/><circle cx="95" cy="236" r="22"/><circle cx="160" cy="232" r="25"/><circle cx="640" cy="232" r="25"/><circle cx="705" cy="236" r="22"/><circle cx="765" cy="232" r="26"/></g>
-   <g><circle cx="70" cy="228" r="6" fill="#ff6fa8"/><circle cx="130" cy="226" r="6" fill="#ffd34d"/><circle cx="670" cy="226" r="6" fill="#ff6fa8"/><circle cx="735" cy="228" r="6" fill="#ffd34d"/><circle cx="185" cy="224" r="5" fill="#fff"/><circle cx="615" cy="224" r="5" fill="#fff"/></g>
-   <polygon points="370,250 430,250 470,450 330,450" fill="#d9cdb5"/>
-   <g fill="#c4b597"><ellipse cx="400" cy="275" rx="26" ry="8"/><ellipse cx="398" cy="320" rx="34" ry="10"/><ellipse cx="402" cy="375" rx="42" ry="12"/><ellipse cx="400" cy="430" rx="50" ry="13"/></g>
-   <g fill="#3b8c3a"><path d="M560 330 q20 -60 40 0z"/><path d="M190 340 q20 -60 40 0z"/></g>
-  </svg>
-  <!-- BEFORE -->
-  <svg id="before" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice">
-   <rect width="800" height="450" fill="#b9c3c9"/>
-   <rect x="220" y="90" width="360" height="150" fill="#d8cfbd"/><polygon points="200,95 400,20 600,95" fill="#5e4a3e"/>
-   <rect x="370" y="160" width="60" height="80" fill="#4a3a30"/><rect x="250" y="130" width="70" height="50" fill="#8aa0ab" stroke="#ddd" stroke-width="5"/><rect x="480" y="130" width="70" height="50" fill="#8aa0ab" stroke="#ddd" stroke-width="5"/>
-   <rect y="235" width="800" height="215" fill="#a08a5c"/>
-   <g fill="#8b7a4a"><ellipse cx="150" cy="330" rx="110" ry="40"/><ellipse cx="620" cy="390" rx="140" ry="45"/><ellipse cx="560" cy="290" rx="90" ry="25"/></g>
-   <g fill="#7c8e3d"><ellipse cx="90" cy="270" rx="70" ry="20"/><ellipse cx="300" cy="410" rx="90" ry="22"/><ellipse cx="700" cy="275" rx="80" ry="18"/></g>
-   <ellipse cx="420" cy="345" rx="95" ry="22" fill="#7d8f96" opacity=".85"/><ellipse cx="410" cy="341" rx="55" ry="9" fill="#a7b8be" opacity=".7"/>
-   <g stroke="#5f7a2a" stroke-width="4" stroke-linecap="round" fill="none">
-    <path d="M30 450 l-8 -70 M40 450 l6 -85 M52 450 l14 -60"/><path d="M200 450 l-10 -60 M210 450 l4 -80 M222 450 l16 -55"/>
-    <path d="M560 450 l-6 -70 M572 450 l8 -90 M585 450 l18 -60"/><path d="M740 450 l-12 -75 M752 450 l2 -95 M766 450 l14 -65"/>
-    <path d="M120 250 l-4 -45 M128 250 l6 -40"/><path d="M660 250 l-6 -42 M670 250 l5 -48"/><path d="M300 300 l-3 -35 M308 300 l6 -30"/><path d="M500 260 l-2 -38 M508 260 l7 -30"/>
-   </g>
-   <g fill="#c9c36a"><circle cx="46" cy="368" r="5"/><circle cx="214" cy="372" r="5"/><circle cx="752" cy="358" r="5"/></g>
-   <g stroke="#6b5640" stroke-width="7"><line x1="0" y1="225" x2="160" y2="215"/><line x1="640" y1="215" x2="800" y2="230"/></g>
-   <g fill="#6b5640"><rect x="20" y="190" width="10" height="45" transform="rotate(-8 25 212)"/><rect x="90" y="185" width="10" height="50"/><rect x="700" y="188" width="10" height="47" transform="rotate(10 705 210)"/></g>
-  </svg>
-  <span class="tag" style="left:14px">BEFORE</span><span class="tag" style="right:14px;background:#2f6b3ccc">AFTER</span>
-  <div class="bar" id="bar"></div><div class="knob" id="knob">⇆</div>
-  <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Before and after slider">
- </div>
- <p class="note">Illustration for this preview. The live site would show photos of Dennis's real jobs.</p>
-</section>
-
-<section id="problems" style="background:#fff">
- <h2>What's going on with your yard?</h2>
- <p class="lead">Tap every problem you've got. We'll show you how it gets fixed and add it to your estimate request.</p>
- <div class="probs" id="probs">
-  <button class="prob" data-k="dead"><span class="ic">🟫</span><b>Dead or patchy grass</b></button>
-  <button class="prob" data-k="pool"><span class="ic">💧</span><b>Water pools after rain</b></button>
-  <button class="prob" data-k="spr"><span class="ic">🚿</span><b>Sprinklers broken or wasting water</b></button>
-  <button class="prob" data-k="curb"><span class="ic">🏡</span><b>Boring curb appeal</b></button>
-  <button class="prob" data-k="xeri"><span class="ic">🌵</span><b>Want a low-water yard</b></button>
- </div>
- <div id="fix"><b>How Lawn D.R fixes it:</b><ul id="fixList"></ul><br><a class="btn" href="#quote">Request an estimate for these</a></div>
-</section>
-
-<section id="zones">
- <h2>Test-run your sprinkler zones</h2>
- <p class="lead">A well-designed system waters every part of the yard without soaking the sidewalk. Tap a zone to turn it on.</p>
- <div class="zones" id="zones">
-  <button class="zone" data-z="1">Front lawn</button><button class="zone" data-z="2">Flower beds</button><button class="zone" data-z="3">Side yard</button><button class="zone" data-z="all">Run all</button>
- </div>
- <div class="yardmap"><svg viewBox="0 0 800 360" width="100%">
-  <rect width="800" height="360" fill="#6fae5a"/>
-  <rect x="250" y="20" width="300" height="120" fill="#efe6d4" stroke="#7a4b33" stroke-width="6"/><text x="400" y="88" text-anchor="middle" font-family="Georgia" font-size="22" fill="#7a4b33">House</text>
-  <rect x="0" y="320" width="800" height="40" fill="#c9c4b3"/><text x="400" y="346" text-anchor="middle" font-size="14" fill="#555">Sidewalk (stays dry)</text>
-  <rect x="380" y="140" width="40" height="180" fill="#d9cdb5"/>
-  <rect x="40" y="150" width="190" height="40" rx="18" fill="#8b5a3c"/><rect x="570" y="150" width="190" height="40" rx="18" fill="#8b5a3c"/>
-  <g fill="#ff6fa8"><circle cx="70" cy="170" r="7"/><circle cx="120" cy="168" r="7"/><circle cx="170" cy="172" r="7"/><circle cx="610" cy="170" r="7"/><circle cx="660" cy="168" r="7"/><circle cx="710" cy="172" r="7"/></g>
-  <g fill="#3d82c4" opacity=".35">
-   <g class="spray" data-z="1"><circle cx="160" cy="260" r="62"/><circle cx="300" cy="260" r="62"/><circle cx="500" cy="260" r="62"/><circle cx="640" cy="260" r="62"/></g>
-   <g class="spray" data-z="2"><ellipse cx="135" cy="170" rx="105" ry="30"/><ellipse cx="665" cy="170" rx="105" ry="30"/></g>
-   <g class="spray" data-z="3"><circle cx="780" cy="70" r="60"/><circle cx="20" cy="70" r="60"/></g>
-  </g>
- </svg></div>
-</section>
-
-<section style="background:#fff">
- <h2>Services</h2><br>
- <div class="grid">
-  <div class="card"><h3>Landscape installation</h3>Front and backyard makeovers, plant beds and curb appeal.</div>
-  <div class="card"><h3>Irrigation</h3>New sprinkler and drip systems, repairs and adjustments.</div>
-  <div class="card"><h3>Drainage</h3>Stop pooling water and runoff before they cause damage.</div>
-  <div class="card"><h3>Water-wise sod &amp; xeriscape</h3>Lawns and native plants that can handle a Texas summer.</div>
- </div>
-</section>
-
-<section style="background:#f4f1e6"><h2>How it works</h2><p class="lead">Simple from the first call to the final walkthrough.</p><div class="steps"><div class="stp" style="background:#fff"><h3>Call or request</h3>Tell Dennis what's going on with your yard.</div><div class="stp" style="background:#fff"><h3>Free estimate</h3>He comes out, walks the property and gives you a quote.</div><div class="stp" style="background:#fff"><h3>The crew installs</h3>Landscaping, irrigation or drainage, done right.</div><div class="stp" style="background:#fff"><h3>Enjoy the yard</h3>Less mowing, less watering, more curb appeal.</div></div></section>
-<section id="quote">
- <h2>Get a free estimate</h2><p class="lead">Dennis usually follows up within a day or two.</p>
- <form id="qf"><input placeholder="Your name" required><input type="tel" placeholder="Phone" required><input placeholder="Neighborhood or ZIP">
- <textarea id="qmsg" rows="4" placeholder="Tell us about your yard"></textarea><button class="btn">Send request</button></form>
- <br><div class="grid"><div class="card"><h3>Hours</h3>Mon–Sat, 7 AM – 6 PM</div><div class="card"><h3>Area</h3>San Antonio &amp; surrounding</div></div>
-</section>
-<footer>© LAWN D.R LANDSCAPING AND IRRIGATION LLC · San Antonio, TX</footer>
-<a class="btn float" href="tel:+12109942934">📞 Call Dennis</a>
+<div class="demo">Sample website prepared for Lawn D.R Landscaping &amp; Irrigation by an independent San Antonio web designer. Not the company's official site.</div>
+<div class="topbar"><div class="wrap"><span>Serving San Antonio · Mon–Sat, 7 AM – 6 PM</span><a href="tel:+12109942934">Call (210) 994-2934</a></div></div>
+<header><div class="wrap"><div class="brand">Lawn D.R<small>Landscaping &amp; Irrigation</small></div>
+<nav><a href="#services">Services</a><a href="#work">Our work</a><a href="#reviews">Reviews</a><a href="#contact">Free estimate</a></nav></div></header>
+<div class="hero"><div class="wrap"><div>
+ <div class="stars" aria-hidden="true">★★★★★</div><div class="rating">Rated 4.9 out of 5 from 122 Google reviews</div>
+ <h1>Landscaping, sprinklers and drainage for San Antonio homes</h1><p>Dennis and his crew install new landscaping, fix and install sprinkler systems, and solve drainage problems. Estimates are free.</p>
+ <div class="actions"><a class="btn" href="tel:+12109942934">Call (210) 994-2934</a><a class="btn outline" href="#contact">Request a free estimate</a></div>
+</div><div class="photo" data-photo="hero">Photo of a finished Lawn D.R front yard</div></div></div>
+<section id="services"><div class="wrap"><h2>What we do</h2><p class="lead">Residential and commercial work across San Antonio and the surrounding area.</p><div class="services"><div class="service"><h3>Landscape installation</h3><p>Front and back yard makeovers, new plant beds, rock and mulch, and better curb appeal.</p></div><div class="service"><h3>Sprinkler and irrigation systems</h3><p>New sprinkler and drip systems, repairs, and adjustments so every part of the yard gets watered.</p></div><div class="service"><h3>Drainage solutions</h3><p>Stop water from pooling in the yard or running toward the house after a heavy rain.</p></div><div class="service"><h3>Sod and water-wise yards</h3><p>New grass that handles Texas summers, plus low-water landscaping with native plants.</p></div></div></div></section>
+<section id="work"><div class="wrap"><h2>Before and after</h2><p class="lead">Drag the white bar left and right to compare the same job before and after.</p>
+ <div class="ba" id="ba"><div class="layer after" data-photo="after">&quot;After&quot; photo of a real Lawn D.R job</div><div class="layer before" id="before" data-photo="before">&quot;Before&quot; photo of the same yard</div>
+  <span class="label" style="left:12px">Before</span><span class="label" style="right:12px">After</span><div class="bar" id="bar"></div><div class="knob" id="knob">Drag</div>
+  <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Compare before and after"></div>
+ <p class="hint">On a phone, slide your finger across the picture.</p><h3 style="margin-top:36px">More recent work</h3><br>
+ <div class="gallery"><div class="photo" data-photo="g1">Job photo</div><div class="photo" data-photo="g2">Job photo</div><div class="photo" data-photo="g3">Job photo</div></div></div></section>
+<section id="reviews"><div class="wrap"><h2>What customers say</h2><p class="lead">From Lawn D.R's Google reviews.</p><div class="reviews"><blockquote>"He gave us a great bid, and he was fair, honest and efficient."<footer>Google review</footer></blockquote><blockquote>"Dennis and his team transformed our front yard and restored our homes beautiful curb appeal."<footer>Google review</footer></blockquote><blockquote>"Got my backyard drainage issues taken care of, now I&#x27;m using them for the front yard."<footer>Google review</footer></blockquote></div></div></section>
+<section><div class="wrap"><h2>How it works</h2><ol class="steps"><li><b>Call or send the form below.</b> Tell us what&#x27;s going on with your yard.</li><li><b>Free estimate.</b> Dennis comes out, walks the property with you and explains your options.</li><li><b>The work gets done.</b> The crew shows up when they say they will and cleans up before leaving.</li></ol></div></section>
+<section id="contact"><div class="wrap"><h2>Request a free estimate</h2>
+ <p class="lead">Fill this out and Dennis will get back to you. Prefer to talk? Call <a href="tel:+12109942934">(210) 994-2934</a>.</p>
+ <form id="qf"><label>Your name<input type="text" required></label><label>Phone number<input type="tel" required></label>
+  <fieldset><legend>What do you need help with?</legend><label class="check"><input type="checkbox"> New landscaping</label><label class="check"><input type="checkbox"> Sprinkler repair or new system</label><label class="check"><input type="checkbox"> Water pooling or drainage</label><label class="check"><input type="checkbox"> New sod or low-water yard</label></fieldset>
+  <label>Anything else we should know? (optional)<textarea rows="4"></textarea></label><button class="btn" type="submit">Send my request</button></form>
+ <div class="info"><div><h3>Phone</h3><a href="tel:+12109942934">(210) 994-2934</a></div><div><h3>Hours</h3>Monday–Saturday<br>7 AM – 6 PM</div><div><h3>Service area</h3>San Antonio and surrounding areas</div></div>
+</div></section>
+<footer class="site-footer"><div class="wrap">© LAWN D.R LANDSCAPING AND IRRIGATION LLC · San Antonio, Texas</div></footer>
+<div class="callbar"><a href="tel:+12109942934">Call (210) 994-2934</a></div>
 <script>
-const r=document.getElementById('baRange'),b=document.getElementById('before'),bar=document.getElementById('bar'),k=document.getElementById('knob');
-function upd(){const v=r.value;b.style.clipPath=`inset(0 ${100-v}% 0 0)`;bar.style.left=k.style.left=v+'%'}
-r.addEventListener('input',upd);upd();
-// teaser animation on first view
-let t=0;const io=new IntersectionObserver(e=>{if(e[0].isIntersecting&&!t){t=1;let v=50,d=-1,n=0;const iv=setInterval(()=>{v+=d*2;if(v<=15||v>=85)d*=-1;if(v===50&&++n>1){clearInterval(iv)}r.value=v;upd()},16)}},{threshold:.6});io.observe(document.getElementById('ba'));
-const fixes={dead:'Soil prep and fresh, drought-tolerant sod',pool:'Drainage correction, like regrading or French drains, to move water away',spr:'Irrigation repair or a new efficient sprinkler or drip system',curb:'Plant beds, borders and a refreshed front-yard design',xeri:'Xeriscape design with rock and Texas native plants'};
-const names={dead:'Dead or patchy grass',pool:'Water pooling',spr:'Sprinkler problems',curb:'Curb appeal',xeri:'Low-water yard'};
-addEventListener('scroll',()=>{const f=document.querySelector('.float');if(f)f.classList.toggle('show',scrollY>innerHeight*.7)},{passive:true});
-const sel=new Set();
-document.querySelectorAll('.prob').forEach(p=>p.onclick=()=>{const key=p.dataset.k;sel.has(key)?sel.delete(key):sel.add(key);p.classList.toggle('on');
- const f=document.getElementById('fix');f.style.display=sel.size?'block':'none';
- document.getElementById('fixList').innerHTML=[...sel].map(x=>`<li>${fixes[x]}</li>`).join('');
- document.getElementById('qmsg').value=sel.size?'I need help with: '+[...sel].map(x=>names[x]).join(', '):''});
-document.querySelectorAll('.zone').forEach(z=>z.onclick=()=>{const id=z.dataset.z;
- document.querySelectorAll('.zone').forEach(o=>o.classList.toggle('on',o===z&&!z.classList.contains('on')));
- const on=z.classList.contains('on');
- document.querySelectorAll('.spray').forEach(s=>s.classList.toggle('on',on&&(id==='all'||s.dataset.z===id)))});
-document.getElementById('qf').onsubmit=e=>{e.preventDefault();e.target.innerHTML='<p><b>Demo only:</b> on the live site, this request would go straight to Dennis by text and email.</p>'};
-</script>
-<script>
-(()=>{const bar=document.createElement('div');bar.className='progress';document.body.appendChild(bar);
-addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
-addEventListener('scroll',()=>{const f=document.querySelector('.float');if(f)f.classList.toggle('show',scrollY>innerHeight*.7)},{passive:true});
-const sel='section h2,section .lead,.card,.prob,.ba,.dash,.chips,.col,.yardmap,.zones,.studio,.stat,.stp,form';
-const els=[...document.querySelectorAll(sel)];els.forEach(e=>e.classList.add('reveal'));
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const sib=[...e.target.parentElement.children].indexOf(e.target);e.target.style.transitionDelay=Math.min(sib,6)*70+'ms';e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-els.forEach(e=>io.observe(e));
-const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=parseFloat(el.dataset.count),dec=+el.dataset.dec||0,suf=el.dataset.suf||'';let t0=null;
- const step=t=>{t0=t0||t;const p=Math.min((t-t0)/1400,1),v=end*(1-Math.pow(1-p,3));el.textContent=v.toFixed(dec)+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step);co.unobserve(el)}),{threshold:.6});
-document.querySelectorAll('[data-count]').forEach(e=>co.observe(e));
-const art=document.querySelector('.heroart');if(art&&matchMedia('(pointer:fine)').matches){art.parentElement.addEventListener('mousemove',e=>{const r=art.getBoundingClientRect(),x=(e.clientX-r.left-r.width/2)/r.width,y=(e.clientY-r.top-r.height/2)/r.height;art.style.transform=`perspective(900px) rotateY(${x*6}deg) rotateX(${-y*6}deg)`});art.parentElement.addEventListener('mouseleave',()=>art.style.transform='')}
-})();
-</script>
-</body></html>
+// Real photos go here (file names in the same folder). Empty = labeled placeholder.
+var PHOTOS={hero:"",before:"",after:"",g1:"",g2:"",g3:""};
+document.querySelectorAll('[data-photo]').forEach(function(el){var src=PHOTOS[el.getAttribute('data-photo')];if(src){el.textContent='';var i=new Image();i.src=src;i.alt='Lawn D.R photo';el.appendChild(i)}});
+var r=document.getElementById('baRange');if(r){var b=document.getElementById('before'),bar=document.getElementById('bar'),k=document.getElementById('knob');
+function upd(){b.style.clipPath='inset(0 '+(100-r.value)+'% 0 0)';bar.style.left=k.style.left=r.value+'%'}r.addEventListener('input',upd);upd()}
+document.getElementById('qf').onsubmit=function(e){e.preventDefault();this.innerHTML='<p><b>This is a sample.</b> On the real site, your request would be sent straight to Dennis.</p>'};
+</script></body></html>
