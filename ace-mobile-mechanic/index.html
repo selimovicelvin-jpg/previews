@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ace Mobile Mechanic | San Antonio — concept preview</title>
+<style>
+:root{--bg:#0e1013;--panel:#181b20;--line:#2a2f37;--y:#f5b301;--txt:#e9ecf1;--mute:#9aa3ae;--red:#ff4d4d;--amb:#ffb020}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--txt);line-height:1.5}
+.demo{background:#fff7d6;color:#5c4400;font-size:13px;text-align:center;padding:8px 12px}
+header{position:sticky;top:0;z-index:20;background:#0e1013ee;backdrop-filter:blur(6px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:12px 5vw}
+.logo{font-weight:900;letter-spacing:.5px;font-size:18px}.logo span{color:var(--y)}
+.btn{display:inline-block;background:var(--y);color:#111;text-decoration:none;border:0;padding:11px 18px;border-radius:10px;font-weight:800;font-size:15px;cursor:pointer}
+.btn.dark{background:transparent;color:var(--txt);border:2px solid var(--line)}
+.hero{padding:56px 5vw 44px;background:repeating-linear-gradient(-45deg,#14171b 0 22px,#111317 22px 44px)}
+.hero h1{font-size:clamp(36px,8vw,64px);line-height:1;font-weight:900;text-transform:uppercase;max-width:760px}
+.hero h1 em{font-style:normal;color:var(--y)}
+.hero p{color:var(--mute);font-size:18px;margin:16px 0 24px;max-width:520px}
+.badge{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);padding:7px 12px;border-radius:999px;margin-bottom:18px;font-weight:700;font-size:14px}
+section{padding:56px 5vw}
+h2{font-size:clamp(26px,5vw,36px);font-weight:900;text-transform:uppercase;margin-bottom:8px}
+.lead{color:var(--mute);max-width:600px;margin-bottom:24px}
+/* dashboard */
+.dash{max-width:860px;background:radial-gradient(ellipse at 50% 0,#1e232b,#0a0c0f);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:inset 0 0 60px #000}
+.lights{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:12px}
+.light{background:#0b0d10;border:1px solid var(--line);border-radius:14px;padding:14px 8px;text-align:center;cursor:pointer;color:#444b55;transition:.2s;font:inherit}
+.light svg{width:44px;height:44px;display:block;margin:0 auto 6px}
+.light small{display:block;font-size:12px;color:var(--mute)}
+.light.on{color:var(--c);box-shadow:0 0 22px var(--c),inset 0 0 10px #0008;border-color:var(--c)}
+.read{margin-top:18px;background:var(--panel);border-radius:14px;padding:20px;min-height:120px}
+.read h3{font-size:20px;margin-bottom:6px}
+.sev{display:inline-block;font-size:12px;font-weight:800;padding:3px 9px;border-radius:6px;margin-bottom:10px}
+.read p{color:var(--mute);margin-bottom:12px}
+.disc{font-size:12px;color:#6c7480;margin-top:10px}
+/* symptoms */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--panel);border:1px solid var(--line);color:var(--txt);padding:10px 14px;border-radius:999px;cursor:pointer;font:inherit;font-weight:600}
+.chip.on{background:var(--y);color:#111;border-color:var(--y)}
+/* compare */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:860px}
+.col{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+.col h3{margin-bottom:12px}
+.step{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px dashed var(--line);opacity:0;transform:translateY(8px);transition:.35s}
+.step.show{opacity:1;transform:none}
+.col.shop .step b{color:var(--red)}.col.ace .step b{color:var(--y)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{color:var(--y);margin-bottom:4px}
+footer{border-top:1px solid var(--line);color:var(--mute);padding:26px 5vw;font-size:14px}
+.float{position:fixed;right:14px;bottom:14px;z-index:30;box-shadow:0 6px 20px #000}
+@media(min-width:820px){.float{display:none}}
+@media(max-width:520px){.cmp{grid-template-columns:1fr}}
+</style></head><body>
+<div class="demo">Concept preview prepared for Ace Mobile Mechanic by an independent San Antonio web designer. Not the business's official website.</div>
+<header><div class="logo">ACE <span>MOBILE</span> MECHANIC</div><a class="btn" href="tel:+12039855275">Call Aaron</a></header>
+
+<div class="hero">
+ <div class="badge">⭐ 5.0 · 201 Google reviews</div>
+ <h1>Broke down?<br><em>I come to you.</em></h1>
+ <p>Mobile auto repair anywhere in San Antonio. You don't need a tow, and you don't have to sit in a waiting room. Aaron fixes it in your driveway or parking lot.</p>
+ <a class="btn" href="#dash">What's that light on my dash?</a> <a class="btn dark" href="sms:+12039855275">Text Aaron</a>
+</div>
+
+<section id="dash">
+ <h2>Tap the light you're seeing</h2>
+ <p class="lead">Learn what your dashboard is telling you, then send Aaron a text that already describes the problem.</p>
+ <div class="dash">
+  <div class="lights" id="lights">
+   <button class="light" data-k="cel" style="--c:var(--amb)"><svg viewBox="0 0 48 48" fill="currentColor"><path d="M10 18h6l3-4h12l2 4h5v6h3v-4h3v12h-3v-4h-3v8h-6l-3 3H17l-3-5h-4v-4H7v5H4V20h3v4h3z"/></svg><small>Check engine</small></button>
+   <button class="light" data-k="bat" style="--c:var(--red)"><svg viewBox="0 0 48 48" fill="currentColor"><path d="M8 14h8v-3h6v3h4v-3h6v3h8v24H8zm5 10v3h8v-3zm15 0v3h3v3h3v-3h3v-3h-3v-3h-3v3z"/></svg><small>Battery</small></button>
+   <button class="light" data-k="temp" style="--c:var(--red)"><svg viewBox="0 0 48 48" fill="currentColor"><path d="M22 6h4v22a6 6 0 1 1-4 0zm6 4h8v3h-8zm0 6h6v3h-6zm0 6h8v3h-8zM6 38c4-3 7 3 11 0s7 3 11 0 7 3 11 0v4c-4 3-7-3-11 0s-7-3-11 0-7-3-11 0z"/></svg><small>Engine temp</small></button>
+   <button class="light" data-k="oil" style="--c:var(--red)"><svg viewBox="0 0 48 48" fill="currentColor"><path d="M4 22l6-2 4 4h18l12-6-14 16H12l-4-6H4zm40-2l2 6a2 2 0 1 1-4 0z"/></svg><small>Oil pressure</small></button>
+   <button class="light" data-k="tire" style="--c:var(--amb)"><svg viewBox="0 0 48 48" fill="currentColor"><path d="M10 12c-6 10-6 18 0 26l3-2c-5-7-5-14 0-22zm28 0-3 2c5 8 5 15 0 22l3 2c6-8 6-16 0-26zM16 38h16l2-4c3-6 3-14 0-20H14c-3 6-3 14 0 20zm7-20h2v10h-2zm0 12h2v3h-2z"/></svg><small>Tire pressure</small></button>
+   <button class="light" data-k="brake" style="--c:var(--red)"><svg viewBox="0 0 48 48" fill="currentColor"><path d="M24 10a14 14 0 1 1 0 28 14 14 0 0 1 0-28zm0 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-2 3h4v10h-4zm0 12h4v3h-4zM6 14l3 1c-3 6-3 12 0 18l-3 1c-3-7-3-13 0-20zm36 0c3 7 3 13 0 20l-3-1c3-6 3-12 0-18z"/></svg><small>Brakes</small></button>
+  </div>
+  <div class="read" id="read"><h3>Nothing selected</h3><p>Tap any light above to see what it usually means.</p></div>
+  <p class="disc">This is general information only. A real diagnosis needs a mechanic. If a red light is on, pull over somewhere safe.</p>
+ </div>
+</section>
+
+<section>
+ <h2>Or describe what it's doing</h2>
+ <p class="lead">Pick everything that applies. When you're done, one tap sends Aaron the list.</p>
+ <div class="chips" id="chips">
+  <button class="chip">Won't start</button><button class="chip">Clicking when I turn the key</button><button class="chip">Overheating</button><button class="chip">Squealing noise</button><button class="chip">Grinding when braking</button><button class="chip">Flat or low tire</button><button class="chip">Leaking fluid</button><button class="chip">A/C blowing warm</button>
+ </div><br>
+ <a class="btn" id="smsBtn" href="sms:+12039855275">Text Aaron about my car</a>
+</section>
+
+<section style="background:#0a0c0f">
+ <h2>The shop vs. your driveway</h2>
+ <p class="lead">Compare what each option costs you in time and hassle.</p>
+ <div class="cmp" id="cmp">
+  <div class="col shop"><h3>🏭 The shop</h3>
+   <div class="step"><b>✕</b> Arrange a tow or a ride</div><div class="step"><b>✕</b> Take time off work</div><div class="step"><b>✕</b> Wait in line for a bay</div><div class="step"><b>✕</b> Leave your car overnight</div><div class="step"><b>✕</b> Find a ride back to pick it up</div></div>
+  <div class="col ace"><h3>🔧 Ace Mobile</h3>
+   <div class="step"><b>✓</b> Call or text Aaron</div><div class="step"><b>✓</b> He shows up at your home or work</div><div class="step"><b>✓</b> Aaron explains the problem before he starts</div><div class="step"><b>✓</b> He fixes it right there</div><div class="step"><b>✓</b> You go on with your day</div></div>
+ </div>
+</section>
+
+<section>
+ <h2>Common jobs</h2><br>
+ <div class="grid">
+  <div class="card"><h3>Starters &amp; batteries</h3>Diagnosed and replaced wherever your car is parked.</div>
+  <div class="card"><h3>Cooling system</h3>Water pumps, thermostats and overheating problems.</div>
+  <div class="card"><h3>Tires</h3>Flat or low tires checked and fixed on-site.</div>
+  <div class="card"><h3>Hyundai &amp; Kia</h3>Reviewers often mention how well Aaron knows these makes.</div>
+ </div><br>
+ <div class="grid"><div class="card"><h3>Hours</h3>Mon–Sat 9 AM – 11:30 PM<br>Sun 8 AM – 11:30 PM</div><div class="card"><h3>Area</h3>San Antonio &amp; surrounding</div></div>
+</section>
+<footer>© Ace Mobile Mechanic · San Antonio, TX</footer>
+<a class="btn float" href="tel:+12039855275">📞 Call now</a>
+<script>
+const info={
+ cel:['Check engine light','amb','Something in the engine or emissions system has logged a fault. It can be as simple as a loose gas cap or as serious as a misfire. If it is flashing, have it looked at right away.','My check engine light is on'],
+ bat:['Battery / charging','red','Your charging system may not be keeping the battery charged. Common causes are a weak battery, a bad alternator or a loose belt. The car could die soon.','My battery warning light is on'],
+ temp:['Engine temperature','red','The engine is running hot. Pull over and let it cool down, because driving it hot can cause major damage. Common causes are low coolant, a bad thermostat or a failing water pump.','My car is overheating'],
+ oil:['Oil pressure','red','Oil pressure is low. Stop driving as soon as it is safe and check your oil level. Running an engine without oil pressure can destroy it.','My oil pressure light is on'],
+ tire:['Tire pressure (TPMS)','amb','One or more tires is low. Check for a nail or a slow leak. Cold weather can also trigger it.','My tire pressure light is on'],
+ brake:['Brake warning','red','Brake fluid may be low, the parking brake may be on, or there may be a problem in the brake system. Brakes are not something to put off.','My brake warning light is on']};
+const sevTxt={red:['STOP SOON','#ff4d4d'],amb:['CHECK SOON','#ffb020']};
+document.querySelectorAll('.light').forEach(l=>l.onclick=()=>{
+ document.querySelectorAll('.light').forEach(o=>o.classList.toggle('on',o===l));
+ const [t,s,d,msg]=info[l.dataset.k];
+ document.getElementById('read').innerHTML=`<span class="sev" style="background:${sevTxt[s][1]};color:#111">${sevTxt[s][0]}</span><h3>${t}</h3><p>${d}</p><a class="btn" href="sms:+12039855275?&body=${encodeURIComponent('Hi Aaron, '+msg+'. Can you come take a look?')}">Text Aaron about this</a>`});
+const chosen=new Set(),sms=document.getElementById('smsBtn');
+document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{c.classList.toggle('on');chosen.has(c.textContent)?chosen.delete(c.textContent):chosen.add(c.textContent);
+ sms.href='sms:+12039855275?&body='+encodeURIComponent(chosen.size?'Hi Aaron, my car: '+[...chosen].join(', ').toLowerCase()+'. Can you come take a look?':'');
+ sms.textContent=chosen.size?`Text Aaron (${chosen.size} issue${chosen.size>1?'s':''})`:'Text Aaron about my car'});
+const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){document.querySelectorAll('.step').forEach((s,i)=>setTimeout(()=>s.classList.add('show'),(i%5)*350+(i>4?150:0)));io.disconnect()}},{threshold:.4});
+io.observe(document.getElementById('cmp'));
+</script>
+</body></html>
